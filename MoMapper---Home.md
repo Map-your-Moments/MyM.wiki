@@ -10,5 +10,5 @@ iOS Yacht Society of International Diplomacy
 - Adam Cumiskey: adam.cumiskey@gmail.com : 862 - 422 - 8545 
 - Justin Wagner: wagnerj5@tcnj.edu : 732 - 284 - 6817
 
-# Project Description:
+## Project Description:
 http://tinyurl.com/a2jl4vk
