@@ -11,8 +11,6 @@ Project Name: MyM
 - Steven Zilberberg: zilberb2@tcnj.edu : (908) 249 - 1026
 - Tim Honeywell: tfhoneywell@gmail.com : (973) 865 - 8227
 
-## MyM Project Description:
-Proposal - https://github.com/srz2/CSC470/blob/master/Documentation/iOSTeamProjectProposalDraft.pdf
+### Proposal & Specifications: [.pdf](https://github.com/srz2/CSC470/blob/master/Documentation/iOSTeamProjectProposalDraft.pdf)
 
-## Presentation
-http://bit.ly/XEAFJb
+### Presentation: [.gslides](http://bit.ly/XEAFJb)
