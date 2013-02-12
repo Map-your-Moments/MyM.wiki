@@ -12,7 +12,7 @@ Project Name: MyM
 - Tim Honeywell: tfhoneywell@gmail.com : (973) 865 - 8227
 
 ## MyM Project Description:
-Proposal - http://tinyurl.com/a2jl4vk
+Proposal - https://github.com/srz2/CSC470/blob/master/Documentation/iOSTeamProjectProposalDraft.pdf
 
 ## Presentation
 http://bit.ly/XEAFJb
