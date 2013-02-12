@@ -1,8 +1,6 @@
  
 # MoMapper
 
-***
-
 iOS Yacht Society of International Diplomacy
 
 ## Developers:
