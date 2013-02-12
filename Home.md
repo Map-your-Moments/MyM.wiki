@@ -10,5 +10,5 @@ iOS Yacht Society of International Diplomacy
 - Steven Zilberberg: zilberb2@tcnj.edu : (908) 249 - 1026
 - Tim Honeywell: tfhoneywell@gmail.com : (973) 865 - 8227
 
-## Project Description:
+## Project Description; Proposal:
 http://tinyurl.com/a2jl4vk
