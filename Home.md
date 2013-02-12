@@ -1,5 +1,6 @@
  
 iOS Yacht Society of International Diplomacy
+Project Name: MyM
 
 ## Developers:
 - Adam Cumiskey: adam.cumiskey@gmail.com : (862) 422 - 8545 
@@ -9,5 +10,5 @@ iOS Yacht Society of International Diplomacy
 - Steven Zilberberg: zilberb2@tcnj.edu : (908) 249 - 1026
 - Tim Honeywell: tfhoneywell@gmail.com : (973) 865 - 8227
 
-## Project Description:
+## MyM Project Description:
 Proposal - http://tinyurl.com/a2jl4vk
