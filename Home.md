@@ -12,6 +12,6 @@ Project Name: MyM
 - Tim Honeywell: tfhoneywell@gmail.com : (973) 865 - 8227
 
 ### Proposal & Specifications: [.pdf](https://github.com/srz2/CSC470/blob/master/Documentation/iOSTeamProjectProposalDraft.pdf)
-### Proposal & Specifications: [.docs](https://docs.google.com/a/apps.tcnj.edu/document/d/1nOM9jCsDS4K9NogM7eeCwo7YgUdrjEq_GlF7FkPBa2w)
+### Proposal & Specifications: [.gdoc](https://docs.google.com/a/apps.tcnj.edu/document/d/1nOM9jCsDS4K9NogM7eeCwo7YgUdrjEq_GlF7FkPBa2w)
 
 ### Presentation: [.gslides](http://bit.ly/XEAFJb)
