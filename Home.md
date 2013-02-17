@@ -18,8 +18,6 @@ Project Name: MyM - Map your Moments.
 
 ### Presentation: [.key](https://github.com/srz2/CSC470/blob/master/Documentation/Presentation01.key)
 
-### Requirements Modeling & Analysis: [.pdf]
-(https://github.com/srz2/CSC470/blob/master/Documentation/iOSStageII.pdf)
+### Requirements Modeling & Analysis: [.pdf](https://github.com/srz2/CSC470/blob/master/Documentation/iOSStageII.pdf)
 
-### Requirements Modeling & Analysis: [.gdoc]
-(https://docs.google.com/document/d/14tJf9eFZSZZrKsZPTCentSrplZ2yfZxz7MlDCaYrJmY/edit)
+### Requirements Modeling & Analysis: [.gdoc](https://docs.google.com/document/d/14tJf9eFZSZZrKsZPTCentSrplZ2yfZxz7MlDCaYrJmY/edit)
