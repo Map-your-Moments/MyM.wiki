@@ -22,4 +22,4 @@ Project Name: MyM - Map your Moments.
 
 ### Requirements Modeling & Analysis: [.gdoc](https://docs.google.com/document/d/14tJf9eFZSZZrKsZPTCentSrplZ2yfZxz7MlDCaYrJmY/edit)
 
-### Design Document: [.gdoc](https://docs.google.com/document/d/14tJf9eFZSZZrKsZPTCentSrplZ2yfZxz7MlDCaYrJmY/edit)
+### Design Document: [.gdoc](https://docs.google.com/document/d/1HAL7GETI97ropugsfTq_nMxlwm9s-3fyktgOUQhU6eQ/edit)
