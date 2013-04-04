@@ -1,4 +1,4 @@
-Team: iOS Yacht Society of International Diplomacy
+Team: iOS
 
 Project: MyM - Map your Moments.
 
