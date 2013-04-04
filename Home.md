@@ -28,5 +28,5 @@ Project: MyM - Map your Moments.
 ## Interface Pictures
 - Registering: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Login.png)
 - Map Interface: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Map.png)
-- Map with MenuBar: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Map\ With\ Slide\ Buttons.png)
+- Map with MenuBar: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Map\ with\ Slide\ Buttons.png)
 - Moment Creation: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Moment\ Creation.png)
