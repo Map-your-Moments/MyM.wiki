@@ -1,3 +1,6 @@
+[Home](https://github.com/srz2/CSC470/wiki) // [Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) // [Developers](https://github.com/srz2/CSC470/wiki/Developers) // [Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) // [Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) // [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
+-----------------------------------------------------------------------------------
+
 ###Project management
 
 We will follow this exact [practice](http://nvie.com/posts/a-successful-git-branching-model/) in developing, fixing, and deploying our application. ([summary .pdf](https://github.com/srz2/CSC470/blob/master/Documentation/Git-branching-model.pdf))
@@ -53,4 +56,3 @@ A [general suggestion](http://boxen.github.com/) for streamlining development on
 		 * File summary.
 		 *
 		 */
-
