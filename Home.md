@@ -2,6 +2,9 @@ Team: iOS
 
 Project: MyM - Map your Moments.
 
+Wiki-links:
+Home
+
 ## Developers
 - Adam Cumiskey: adam.cumiskey@gmail.com : (862) 422 - 8545 
 - David Hand: handd1@tcnj.edu: (609) 408 - 1609
