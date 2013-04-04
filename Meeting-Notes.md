@@ -1,6 +1,6 @@
 While the team has met each Wednesday for the past two months, meeting documentation began April 3.
 
-## Meeting April 3 (2:30 - 5)
+## Meeting April 3 (2:30 - 5:00)
 
 All team members in attendance
 - Discussed finished registration and login pages - finished interfacing with S3 and DynamoDB
