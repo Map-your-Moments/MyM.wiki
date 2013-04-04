@@ -1,3 +1,6 @@
+[Home](https://github.com/srz2/CSC470/wiki) // [Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) // [Developers](https://github.com/srz2/CSC470/wiki/Developers) // [Technical Notes](https://github.com/srz2/CSC470/wiki/Technical-Notes) // [Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) // [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
+-----------------------------------------------------------------------------------
+
 While the team has met each Wednesday for the past two months, meeting documentation began April 3.
 
 ## Meeting April 3 (2:30 - 5:00)
