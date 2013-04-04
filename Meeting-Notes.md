@@ -16,3 +16,11 @@ Worked on the Verification code. Once a new registers a new account, a verificat
 
 ### Justin Wagner
 Worked with Adam on setting up the TableListViewController for the FriendsList. Also, we implemented the open-source AwesomeMenu library to create a unique menu for moment creation on the user's Map page. Created icons for the buttons and each specific moment.
+
+## Meeting April 4 (10:00 - 1:30)
+
+Dave & Tim
+
+- Installed and configured rvm, ruby, aws-sdk, rails, and helios
+- Got ruby client/server interaction functional
+- Started investigating rails
