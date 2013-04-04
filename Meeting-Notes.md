@@ -21,6 +21,6 @@ Worked with Adam on setting up the TableListViewController for the FriendsList. 
 
 Dave & Tim
 
-- Installed and configured rvm, ruby, aws-sdk, rails, and helios
-- Got ruby client/server interaction functional
+- Installed and configured rvm, ruby, aws-sdk, rails, and helios on EC2
+- Got ruby client/server interaction functional between local and EC2
 - Started investigating rails
