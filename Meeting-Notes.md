@@ -4,9 +4,10 @@ While the team has met each Wednesday for the past two months, meeting documenta
 
 All team members in attendance
 - Discussed finished registration and login pages - finished interfacing with S3 and DynamoDB
-- Opened up new branch for Justin to begin development of Friends feature
+- Justin and Adam worked on implementation of friends list
 - Opened up new branch for Tim and Dave to begin Server side development
 - Adam and Steve continued development of their own feature branches
+- Adam and Justin added AwesomeMenu to Map view
 
 ### Adam Cumiskey
 Helped Justin set up the FriendsListViewController and then me and him worked on adding the AwesomeMenu button to the map. This will allow us to have a cool way to add different types of blog posts from the map.
