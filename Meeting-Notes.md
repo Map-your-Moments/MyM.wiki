@@ -24,6 +24,9 @@ Worked with Adam on setting up the TableListViewController for the FriendsList. 
 ### Dave Hand
 Worked with Marcelo to finalize verification code and AWS interaction with DynamoDB and SES. Verification code is now functioning correctly. Worked with Tim on launching server and laying out HTTP communications between iPhone and EC2 server. Discovered JSONKit for HTTP handling on iPhone client side.
 
+### Steven Zilberberg
+Continued work on moment creation. Developed a testing apparatus to determine types of moments to create. Became familiarized with the with data structure changes that have implemented. Reduced previously done work into a generic class. View still has minor bugs which will be squashed and sound and video implementation is still needed as well as overall sharing functionality.
+
 ## Meeting April 4 (10:00 - 1:30)
 
 Dave & Tim
