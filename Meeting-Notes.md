@@ -13,3 +13,6 @@ Helped Justin set up the FriendsListViewController and then me and him worked on
 
 ### Marcelo Mazzotti
 Worked on the Verification code. Once a new registers a new account, a verification code will be sent to his email among with a welcome email. The same code is requested during the user's first login. If the user inputs it right, his email is confirmed and the verification code is not needed anymore.
+
+### Justin Wagner
+Worked with Adam on setting up the TableListViewController for the FriendsList. Also, we implemented the open-source AwesomeMenu library to create a unique menu for moment creation on the user's Map page. Created icons for the buttons and each specific moment.
