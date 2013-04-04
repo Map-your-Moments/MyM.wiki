@@ -3,7 +3,7 @@ Team: iOS
 Project: MyM - Map your Moments.
 
 Wiki-links:
-Home
+[Developers](https://github.com/srz2/CSC470/wiki/Developers)
 
 ## Developers
 - Adam Cumiskey: adam.cumiskey@gmail.com : (862) 422 - 8545 
