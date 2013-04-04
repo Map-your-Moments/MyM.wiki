@@ -5,6 +5,7 @@ The project has been divided into multiple features to work on concurrently. Mos
 
 * Server Code - Ruby, Rails backend - Dave and Tim
 * Moment Views - XCode - Steve
+* Local & Database Submission - Steve
 * Friends List - Justin and Adam
 * Login/Registration - Marcelo and Dave (all commits credited to Marcelo on git)
 * Verification Code and Welcome Email - Marcelo
