@@ -7,6 +7,15 @@ We will follow this exact [practice](http://nvie.com/posts/a-successful-git-bran
 
 A [general suggestion](http://boxen.github.com/) for streamlining development on OSX is [Boxen](https://github.com/boxen/our-boxen). Boxen can eliminate a lot of headache.
 
+### Issue tracker protocol
+
+1. Every issue must be attached to a milestone
+1. Every issue must be properly labeled
+1. Every issue must follow the format "iPhone - issue name" or "Server - issue name"
+1. Issue names will be concise
+1. If further detail is needed, add a description
+1. Issues will be [closed with commits](https://github.com/blog/1386-closing-issues-via-commit-messages)
+
 ###Code styling
 
 1. Minimize whitespace.
