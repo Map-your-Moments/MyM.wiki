@@ -3,7 +3,7 @@ Team: iOS
 Project: MyM - Map your Moments.
 
 Wiki-links:
-[Home](https://github.com/srz2/CSC470/wiki)[Developers](https://github.com/srz2/CSC470/wiki/Developers)
+[Home](https://github.com/srz2/CSC470/wiki) [Developers](https://github.com/srz2/CSC470/wiki/Developers) [Technical Notes](https://github.com/srz2/CSC470/wiki/Technical-Notes)
 
 ## Developers
 - Adam Cumiskey: adam.cumiskey@gmail.com : (862) 422 - 8545 
@@ -12,9 +12,6 @@ Wiki-links:
 - Marcelo Mazzotti Paes de Almeida: paesdem1@tcnj.edu : (609) 424 - 6128
 - Steven Zilberberg: zilberb2@tcnj.edu : (908) 249 - 1026
 - Tim Honeywell: tfhoneywell@gmail.com : (973) 865 - 8227
-
-## Links
-- [Technical Notes](https://github.com/srz2/CSC470/wiki/Technical-Notes)
 
 ## Documents
 - Proposal & Specifications: [.pdf](https://github.com/srz2/CSC470/blob/master/Documentation/iOSTeamProjectProposalDraft.pdf)
