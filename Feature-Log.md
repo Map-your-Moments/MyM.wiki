@@ -1,0 +1,9 @@
+The project has been divided into multiple features to work on concurrently. Most features have had some form of pair programming. Each feature currently or previously branched is listed below, as well as contributors to each branch.
+
+Server Code - Ruby, Rails backend - Dave and Tim
+Moment Views - XCode - Steve
+Friends List - Justin and Adam
+Login/Registration - Marcelo and Dave (all commits credited to Marcelo on git)
+Map Interface and NavBox - Adam and Justin
+
+In addition, AWS Console Management has been worked on by both Dave and Tim, including generating permissions and creating/updating the DynamoDB, S3 storage, and EC2 instance. Marcelo has interfaced with SES.
