@@ -12,7 +12,7 @@ A [general suggestion](http://boxen.github.com/) for streamlining development on
 1. Every issue must be attached to a milestone
 1. Every issue must be properly labeled
 1. Every issue must follow the format "iPhone - issue name" or "Server - issue name"
-1. Issue names will be concise
+1. Issue names must be concise
 1. If further detail is needed, add a description
 1. Issues will be [closed with commits](https://github.com/blog/1386-closing-issues-via-commit-messages)
 
