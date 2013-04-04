@@ -1,4 +1,4 @@
-## Documents
+
 - Proposal & Specifications: [.pdf](https://github.com/srz2/CSC470/blob/master/Documentation/iOSTeamProjectProposalDraft.pdf)
 - Proposal & Specifications: [.gdoc](https://docs.google.com/a/apps.tcnj.edu/document/d/1nOM9jCsDS4K9NogM7eeCwo7YgUdrjEq_GlF7FkPBa2w/edit)
 - Gantt chart: [.pdf](https://github.com/srz2/CSC470/blob/master/Documentation/gantt.pdf)
