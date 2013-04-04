@@ -18,6 +18,9 @@ Worked on the Verification code. Once a new registers a new account, a verificat
 ### Justin Wagner
 Worked with Adam on setting up the TableListViewController for the FriendsList. Also, we implemented the open-source AwesomeMenu library to create a unique menu for moment creation on the user's Map page. Created icons for the buttons and each specific moment.
 
+### Dave Hand
+Worked with Marcelo to finalize verification code and AWS interaction with DynamoDB and SES. Verification code is now functioning correctly. Worked with Tim on launching server and laying out HTTP communications between iPhone and EC2 server. Discovered JSONKit for HTTP handling on iPhone client side.
+
 ## Meeting April 4 (10:00 - 1:30)
 
 Dave & Tim
