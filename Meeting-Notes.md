@@ -1,5 +1,11 @@
-[Home](https://github.com/srz2/CSC470/wiki) // [Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) // [Developers](https://github.com/srz2/CSC470/wiki/Developers) // [Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) // [Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) // [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
------------------------------------------------------------------------------------
+[Home](https://github.com/srz2/CSC470/wiki) //
+[Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) //
+[Developers](https://github.com/srz2/CSC470/wiki/Developers) //
+[Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) //
+[Guides](https://github.com/srz2/CSC470/wiki/Guides) //
+[Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
+[Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
+* * *
 
 While the team has met each Wednesday for the past two months, meeting documentation began April 3.
 
