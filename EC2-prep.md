@@ -2,7 +2,7 @@ The MyM backend runs on EC2, specifically, an EC2 micro instance running the Ama
 
 To prep a fresh AMI for use, use the following guide. Substitute appropriate current version numbers as necessary.
 
-```
+``` bash
 // update defaults
 sudo yum update
 
