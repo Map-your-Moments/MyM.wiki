@@ -1,0 +1,30 @@
+The MyM backend runs on EC2, specifically, an EC2 micro instance running the Amazon Linux AMI.
+
+To prep a fresh AMI for use, use the following guide. Substitute appropriate current version numbers as necessary.
+
+```
+// update defaults
+sudo yum update
+
+// install basics
+sudo yum install git
+sudo yum install gcc
+sudo yum install gcc-c++
+sudo yum install make.x86_64
+sudo yum install openssl097a.x86_64
+sudo yum install openssl-static.x86_64
+sudo yum install python-devel
+sudo yum install sqlite-devel
+
+// install rvm
+bash -s stable < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer)
+echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bash_profile
+source ~/.bash_profile
+rvm install 1.9.3 && rvm use 1.9.3
+rvm rubygems latest
+
+// install mym dependancies
+gem install aws-sdk
+gem install rails
+gem install therubyracer
+```
