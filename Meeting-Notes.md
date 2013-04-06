@@ -34,3 +34,11 @@ Dave & Tim
 - Installed and configured rvm, ruby, aws-sdk, rails, and helios on EC2
 - Got ruby client/server interaction functional between local and EC2
 - Started investigating rails
+
+## Meeting April 6 (10:30 - 12:00)
+
+Dave & Tim
+
+- Installed and configured SQL and ruby racer for rails development on EC2
+- Began development of sample iOS communicable server through rails (not committing to repository, just sample)
+- Began to design and hash out interface and functionality
