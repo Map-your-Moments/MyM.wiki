@@ -48,3 +48,13 @@ Dave & Tim
 - Installed and configured SQL and ruby racer for rails development on EC2
 - Began development of sample iOS communicable server through rails (not committing to repository, just sample)
 - Began to design and hash out interface and functionality
+
+## Meeting April 7 (4:00 - 6:30)
+
+Dave & Steve
+
+- Met in the IMM ULab as part of coding implementation party
+- Dave (developed and added base rails application for users) - add Model, Controller, and several views
+  (due to SSH key, commit is authored to Tim)
+- Steve: continued development of creating and editing moments
+- Justin and Adam: worked from home on additional features
