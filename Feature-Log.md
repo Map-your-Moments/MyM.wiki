@@ -9,7 +9,7 @@
 
 The project has been divided into multiple features to work on concurrently. Most features have had some form of pair programming. Each feature currently or previously branched is listed below, as well as contributors to each branch.
 
-* Server Code - Ruby, Rails backend - Dave and Tim
+* Server Code - Ruby, Rails backend - Dave and Tim (due to Tim setting up ssh keys, all commits will be authored to him : as of April 7, both have contributed even amount to development)
 * Moment Views - XCode - Steve
 * Local & Database Submission - Steve
 * Friends List - Justin and Adam
