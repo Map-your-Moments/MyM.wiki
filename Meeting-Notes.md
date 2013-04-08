@@ -64,5 +64,5 @@ Started fresh EC2 micro instance, running Amazon Linux. Installed and configured
 
 ## Meeting April 8 (5:00 - 6:00)
 
-## Justin and Adam
+### Justin and Adam
 Completed the map view by fixing the menu (navbox) bug. All functions of the navbox and AwesomeMenu work as intended now. Began implementation on custom annotation view for the moment pins. 
