@@ -61,3 +61,8 @@ Continued work on moment creation. Developed a testing apparatus to determine ty
 
 ### Tim Honeywell
 Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here](EC2-prep).) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.
+
+## Meeting April 8 (5:00 - 6:00)
+
+## Justin and Adam
+Completed the map view by fixing the menu (navbox) bug. All functions of the navbox and AwesomeMenu work as intended now. Began implementation on custom annotation view for the moment pins. 
