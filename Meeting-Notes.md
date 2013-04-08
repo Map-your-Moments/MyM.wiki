@@ -33,6 +33,9 @@ Worked with Marcelo to finalize verification code and AWS interaction with Dynam
 ### Steven Zilberberg
 Continued work on moment creation. Developed a testing apparatus to determine types of moments to create. Became familiarized with the with data structure changes that have implemented. Reduced previously done work into a generic class. View still has minor bugs which will be squashed and sound and video implementation is still needed as well as overall sharing functionality.
 
+### Tim Honeywell
+Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here](EC2-prep).) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.
+
 ## Meeting April 4 (10:00 - 1:30)
 
 Dave & Tim
