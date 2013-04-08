@@ -7,7 +7,31 @@
 [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
 * * *
 
-While the team has met each Wednesday for the past two months, meeting documentation began April 3.
+## Meeting April 7 (4:00 - 6:30)
+
+Dave & Steve
+
+- Met in the IMM ULab as part of coding implementation party
+- Dave (developed and added base rails application for users) - add Model, Controller, and several views
+  (due to SSH key, commit is authored to Tim)
+- Steve: continued development of creating and editing moments
+- Justin and Adam: worked from home on additional features
+
+## Meeting April 6 (10:30 - 12:00)
+
+Dave & Tim
+
+- Installed and configured SQL and ruby racer for rails development on EC2
+- Began development of sample iOS communicable server through rails (not committing to repository, just sample)
+- Began to design and hash out interface and functionality
+
+## Meeting April 4 (10:00 - 1:30)
+
+Dave & Tim
+
+- Installed and configured rvm, ruby, aws-sdk, rails, and helios on EC2
+- Got ruby client/server interaction functional between local and EC2
+- Started investigating rails
 
 ## Meeting April 3 (2:30 - 5:00)
 
@@ -35,29 +59,3 @@ Continued work on moment creation. Developed a testing apparatus to determine ty
 
 ### Tim Honeywell
 Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here](EC2-prep).) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.
-
-## Meeting April 4 (10:00 - 1:30)
-
-Dave & Tim
-
-- Installed and configured rvm, ruby, aws-sdk, rails, and helios on EC2
-- Got ruby client/server interaction functional between local and EC2
-- Started investigating rails
-
-## Meeting April 6 (10:30 - 12:00)
-
-Dave & Tim
-
-- Installed and configured SQL and ruby racer for rails development on EC2
-- Began development of sample iOS communicable server through rails (not committing to repository, just sample)
-- Began to design and hash out interface and functionality
-
-## Meeting April 7 (4:00 - 6:30)
-
-Dave & Steve
-
-- Met in the IMM ULab as part of coding implementation party
-- Dave (developed and added base rails application for users) - add Model, Controller, and several views
-  (due to SSH key, commit is authored to Tim)
-- Steve: continued development of creating and editing moments
-- Justin and Adam: worked from home on additional features
