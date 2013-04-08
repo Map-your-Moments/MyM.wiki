@@ -7,6 +7,8 @@
 [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
 * * *
 
+Regular weekly meetings have been taking place since mid February. Meeting documentation only started beginning of April. 
+
 ## Meeting April 7 (4:00 - 6:30)
 
 Dave & Steve
