@@ -7,7 +7,12 @@
 [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
 * * *
 
-<h2>Regular weekly meetings have been taking place since mid February. Meeting documentation only started beginning of April. </h2>
+###Regular weekly meetings have been taking place since mid February. Meeting documentation only started beginning of April.
+
+## Meeting April 9 (5:00 - 7:00)
+### Tim, Adam, Steve, Marcelo
+
+Merged all feature branches into develop, working through merge conflicts and unifying the pbxproj. A terrifying ordeal.
 
 ## Meeting April 8 (5:00 - 6:00)
 
