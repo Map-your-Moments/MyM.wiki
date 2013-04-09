@@ -9,22 +9,22 @@
 
 ###Regular weekly meetings have been taking place since mid February. Meeting documentation only started beginning of April.
 
-## Meeting April 9 (5:00 - 7:00)
+## April 9 (5:00 - 7:00)
 ### Tim, Adam, Steve, Marcelo
 
 Merged all feature branches into develop, working through merge conflicts and unifying the pbxproj. A terrifying ordeal.
 
-## Meeting April 8 (5:00 - 6:00)
+## April 8 (5:00 - 6:00)
 
 ### Justin and Adam
 Completed the map view by fixing the menu (navbox) bug. All functions of the navbox and AwesomeMenu work as intended now. Began implementation on custom annotation view for the moment pins. 
 
-##Meeting April 8 (3:30-4:30)
+## April 8 (3:30-4:30)
 
 ### Dave and Tim
 Worked on finalizing the code for the login and register functionality server side. New session controller was added to handle multiple users to the server at once. Bcrypt encryption was implemented in order to protect passwords.
 
-## Meeting April 7 (4:00 - 6:30)
+## April 7 (4:00 - 6:30)
 
 ### Dave & Steve
 
@@ -34,7 +34,7 @@ Worked on finalizing the code for the login and register functionality server si
 - Steve: continued development of creating and editing moments
 - Justin and Adam: worked from home on additional features
 
-## Meeting April 6 (10:30 - 12:00)
+## April 6 (10:30 - 12:00)
 
 ### Dave & Tim
 
@@ -42,7 +42,7 @@ Worked on finalizing the code for the login and register functionality server si
 - Began development of sample iOS communicable server through rails (not committing to repository, just sample)
 - Began to design and hash out interface and functionality
 
-## Meeting April 4 (10:00 - 1:30)
+## April 4 (10:00 - 1:30)
 
 ### Dave & Tim
 
@@ -50,7 +50,7 @@ Worked on finalizing the code for the login and register functionality server si
 - Got ruby client/server interaction functional between local and EC2
 - Started investigating rails
 
-## Meeting April 3 (2:30 - 5:00)
+## April 3 (2:30 - 5:00)
 
 ### All team members in attendance
 - Discussed finished registration and login pages - finished interfacing with S3 and DynamoDB
