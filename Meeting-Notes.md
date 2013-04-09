@@ -9,9 +9,19 @@
 
 <h2>Regular weekly meetings have been taking place since mid February. Meeting documentation only started beginning of April. </h2>
 
+## Meeting April 8 (5:00 - 6:00)
+
+### Justin and Adam
+Completed the map view by fixing the menu (navbox) bug. All functions of the navbox and AwesomeMenu work as intended now. Began implementation on custom annotation view for the moment pins. 
+
+##Meeting April 8 (3:30-4:30)
+
+### Dave and Tim
+Worked on finalizing the code for the login and register functionality server side. New session controller was added to handle multiple users to the server at once. Bcrypt encryption was implemented in order to protect passwords.
+
 ## Meeting April 7 (4:00 - 6:30)
 
-Dave & Steve
+### Dave & Steve
 
 - Met in the IMM ULab as part of coding implementation party
 - Dave (developed and added base rails application for users) - add Model, Controller, and several views
@@ -21,7 +31,7 @@ Dave & Steve
 
 ## Meeting April 6 (10:30 - 12:00)
 
-Dave & Tim
+### Dave & Tim
 
 - Installed and configured SQL and ruby racer for rails development on EC2
 - Began development of sample iOS communicable server through rails (not committing to repository, just sample)
@@ -29,7 +39,7 @@ Dave & Tim
 
 ## Meeting April 4 (10:00 - 1:30)
 
-Dave & Tim
+### Dave & Tim
 
 - Installed and configured rvm, ruby, aws-sdk, rails, and helios on EC2
 - Got ruby client/server interaction functional between local and EC2
@@ -37,7 +47,7 @@ Dave & Tim
 
 ## Meeting April 3 (2:30 - 5:00)
 
-All team members in attendance
+### All team members in attendance
 - Discussed finished registration and login pages - finished interfacing with S3 and DynamoDB
 - Justin and Adam worked on implementation of friends list
 - Opened up new branch for Tim and Dave to begin Server side development
@@ -61,13 +71,3 @@ Continued work on moment creation. Developed a testing apparatus to determine ty
 
 ### Tim Honeywell
 Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here](EC2-prep).) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.
-
-##Meeting April 8 (3:30-4:30)
-
-### Dave and Tim
-Worked on finalizing the code for the login and register functionality server side. New session controller was added to handle multiple users to the server at once. Bcrypt encryption was implemented in order to protect passwords.
-
-## Meeting April 8 (5:00 - 6:00)
-
-### Justin and Adam
-Completed the map view by fixing the menu (navbox) bug. All functions of the navbox and AwesomeMenu work as intended now. Began implementation on custom annotation view for the moment pins. 
