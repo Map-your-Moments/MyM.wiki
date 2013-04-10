@@ -7,7 +7,13 @@
 [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
 * * *
 
-###Regular weekly meetings have been taking place since mid February. Meeting documentation only started beginning of April.
+### Regular weekly meetings have been taking place since mid February.
+### Meeting documentation only started beginning of April.
+
+## April 10 (2:30 - ?)
+### everyone
+
+Met with Dr. DePasquale to discuss our progress and plans. Continued our meeting in the Mac lab, cleaning up yesterday's merge and preparing things for alpha testing.
 
 ## April 9 (5:00 - 7:00)
 ### Tim, Adam, Steve, Marcelo
