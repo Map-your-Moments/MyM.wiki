@@ -10,10 +10,10 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
-## April 10 (2:30 - ?)
+## April 10 (2:30 - 7:00)
 ### everyone
 
-Met with Dr. DePasquale to discuss our progress and plans. Continued our meeting in the Mac lab, cleaning up yesterday's merge and preparing things for alpha testing.
+Met with Dr. DePasquale to discuss our progress and plans. Continued our meeting in the Mac lab, cleaning up yesterday's merge and preparing things for alpha testing. Ended meeting with a merge to master, marking our reaching version 0.1.0, a functional app, albeit minimally so.
 
 ## April 9 (5:00 - 7:00)
 ### Tim, Adam, Steve, Marcelo
