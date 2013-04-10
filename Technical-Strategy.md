@@ -22,6 +22,10 @@ A [general suggestion](http://boxen.github.com/) for streamlining development on
 1. If further detail is needed, add a description
 1. Issues will be [closed with commits](https://github.com/blog/1386-closing-issues-via-commit-messages)
 
+### Versioning
+
+We will follow [semantic versioning](http://semver.org/).
+
 ###Code styling
 
 1. Minimize whitespace.
