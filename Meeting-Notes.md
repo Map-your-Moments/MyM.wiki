@@ -10,8 +10,23 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## April 14 (1:00 - 3:30, 5:30 - 8:00)
+### Dave and Tim
+
+Began development of backend for MyM friends system. System can process friend requests and has error checking to prevent requests between those who are friends already or requests to users who do not exist. Need to add confirmation for friend requests as opposed to automatically becoming friends.
+
+## April 13 (2:00 - 3:00)
+### Dave and Tim
+
+Developed email service for MyM through Amazon SES. SES fully integrated with backend in order to send emails seamlessly from MyM email (mapyourmoments.corp@gmail.com).
+
+## April 11 (5:00 - 8:00)
+### Dave and Tim
+
+Met with each other to begin development on the server in regards to user authentication on client-side. Settled on generation of access tokens and sending access token to iPhone so that iPhone can verify user during later HTTP requests to the server. 
+
 ## April 10 (2:30 - 7:00)
-### everyone
+### Everyone
 
 Met with Dr. DePasquale to discuss our progress and plans. Continued our meeting in the Mac lab, cleaning up yesterday's merge and preparing things for alpha testing. Ended meeting with a merge to master, marking our reaching version 0.1.0, a functional app, albeit minimally so.
 
