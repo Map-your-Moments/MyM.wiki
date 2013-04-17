@@ -10,6 +10,10 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## April 17 (2:30 - 5:30 PM)
+### Everyone
+
+
 ## April 15 (8:00 - 9:00 PM)
 ### Dave and Tim
 
