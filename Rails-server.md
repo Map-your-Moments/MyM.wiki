@@ -2,7 +2,7 @@ Detach the server:
 ```bash
 rails s -d 
 ```
-Kill a detached the server:
+Kill a detached server:
 ```
 cat tmp/pids/server.pid
 kill -9 [pid]
