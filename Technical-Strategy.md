@@ -26,7 +26,7 @@ A [general suggestion](http://boxen.github.com/) for streamlining development on
 
 We will follow [semantic versioning](http://semver.org/).
 
-### [Resources](AWS-resources)
+### [Resources](AWS-Resource-Management)
 
 ###Code styling
 
