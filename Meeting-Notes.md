@@ -22,7 +22,7 @@ Fixed several methods of Friendships controller after bugs found when connecting
 ## April 14 (1:00 - 3:30, 5:30 - 8:00)
 ### Dave and Tim
 
-Began development of backend for MyM friends system. Used railscast on creating a friends system as reference. System can process friend requests and has error checking to prevent requests between those who are friends already or requests to users who do not exist. Need to add confirmation for friend requests as opposed to automatically becoming friends.
+Began development of backend for MyM friends system. Used railscast on creating a friends system as reference. System can process friend requests and has error checking to prevent requests between those who are friends already or requests to users who do not exist. Need to add confirmation for friend requests as opposed to automatically becoming friends. MyM email now cleared for production-level sending (10K per day, 5 per second).
 
 ## April 13 (2:00 - 3:00)
 ### Dave and Tim
