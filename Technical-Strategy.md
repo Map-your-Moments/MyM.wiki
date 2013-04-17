@@ -26,6 +26,8 @@ A [general suggestion](http://boxen.github.com/) for streamlining development on
 
 We will follow [semantic versioning](http://semver.org/).
 
+### [Resources](AWS-resources)
+
 ###Code styling
 
 1. Minimize whitespace.
