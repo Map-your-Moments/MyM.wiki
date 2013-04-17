@@ -7,6 +7,6 @@
 [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
 * * *
 
-### Setting up a MyM backend server
+### [Setting up a MyM backend](EC2-prep)
 
-Follow this [guide](EC2-prep).
+### [Running the Rails server](Rails-server)
