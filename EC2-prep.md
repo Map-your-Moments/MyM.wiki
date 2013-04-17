@@ -1,3 +1,12 @@
+[Home](https://github.com/srz2/CSC470/wiki) //
+[Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) //
+[Developers](https://github.com/srz2/CSC470/wiki/Developers) //
+[Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) //
+[Guides](https://github.com/srz2/CSC470/wiki/Guides) //
+[Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
+[Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
+* * *
+
 The MyM backend runs on EC2, specifically, an EC2 micro instance running the Amazon Linux AMI.
 
 To prep a fresh AMI for use, use the following guide. Substitute appropriate current version numbers as necessary.
