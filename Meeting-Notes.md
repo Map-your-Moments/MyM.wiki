@@ -13,6 +13,8 @@
 ## April 17 (2:30 - 5:30 PM)
 ### Everyone
 
+-Discussed the final stages of development, what was left to implement, and who would do it.
+
 
 ## April 15 (8:00 - 9:00 PM)
 ### Dave and Tim
