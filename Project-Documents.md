@@ -20,7 +20,7 @@
 - Project Update: [.gdoc](https://docs.google.com/presentation/d/1HotOhEp-7ptUkBX3NMATZvOe8oqsKpjsLC0lD6hea_8/edit?usp=sharing)
 
 ## Interface Pictures
-- Login: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Login.png)
+- Login: [.png](https://github.com/srz2/CSC470/blob/develop/design/Login.png)
 - Registering: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Register.png)
 - Map Interface: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Map.png)
 - Map with MenuBar: [.png](https://github.com/srz2/CSC470/blob/master/design/Interface_Photos/Map\ with\ Slide\ Buttons.png)
