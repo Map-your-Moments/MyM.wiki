@@ -10,7 +10,7 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
-## April 21 (2:30 - 5:30 PM)
+## April 21 (2:00 - EDIT!!! PM)
 ### Everyone
 
 -
