@@ -10,11 +10,12 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
-## April 21 (2:00 - EDIT!!! PM)
+## April 21 (2:00 - 6:00 PM)
 ### Everyone
 
 - Fully functional iPhone registration and login via JSON/Rails (Marcelo, Dave, Tim)
 - New UI look (Marcelo, Tim)
+- 
 
 ## April 17 (2:30 - 5:30 PM)
 ### Everyone
