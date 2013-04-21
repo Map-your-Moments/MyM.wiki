@@ -13,12 +13,14 @@
 ## April 21 (2:00 - EDIT!!! PM)
 ### Everyone
 
--
+- Fully functional iPhone registration and login via JSON/Rails (Marcelo, Dave, Tim)
+- New UI look (Marcelo)
 
 ## April 17 (2:30 - 5:30 PM)
 ### Everyone
 
--Discussed the final stages of development, what was left to implement, and who would do it.
+- Discussed the final stages of development, what was left to implement, and who would do it.
+- Decided on S3 storage structure.
 
 
 ## April 15 (8:00 - 9:00 PM)
