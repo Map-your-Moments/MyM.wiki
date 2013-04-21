@@ -10,3 +10,5 @@
 ### [Setting up a MyM backend](EC2-prep)
 
 ### [Running the Rails server](Rails-server)
+
+### [Moment storage in S3](S3-Moment-Storage)
