@@ -16,6 +16,7 @@
 - Fully functional iPhone registration and login via JSON/Rails (Marcelo, Dave, Tim)
 - New UI look for login and registration (Marcelo, Tim)
 - Updated Icon (Tim)
+- New banner notification (Marcelo)
 
 ## April 17 (2:30 - 5:30 PM)
 ### Everyone
