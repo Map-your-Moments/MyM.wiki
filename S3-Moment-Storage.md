@@ -25,3 +25,5 @@ set Caption:
 ```text
 lalala
 ```
+
+This schema is used so that the mapview only has to query S3. When a user wants to view a moment in more detail, the additional data (namely, comments) will be accessed from RDS via the Rails server.
