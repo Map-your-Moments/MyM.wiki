@@ -10,6 +10,13 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## April 21 (12:00AM - 1:00 AM)
+### Steve and Tim
+
+- Merged user settings to development
+- Fixed merge problem
+- Steve needs to figure out how to be less of a git idiot  
+
 ## April 21 (2:00 - 6:00 PM)
 ### Everyone
 
