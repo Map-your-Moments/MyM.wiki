@@ -17,6 +17,8 @@
 - New UI look for login and registration (Marcelo, Tim)
 - Updated Icon (Tim)
 - New banner notification (Marcelo)
+- User settings view (steven)
+- User settings password and picture change (steven)
 
 ## April 17 (2:30 - 5:30 PM)
 ### Everyone
