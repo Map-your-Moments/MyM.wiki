@@ -10,6 +10,12 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## April 23 (5:30PM - 7:00 AM)
+### Steve, Justin and Adam
+
+- Fixed drawing issue with profile viewer (steven)
+- Started view info page (steve)
+
 ## April 21 (12:00AM - 1:00 AM)
 ### Steve and Tim
 
