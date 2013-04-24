@@ -10,7 +10,7 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
-## April 23 (2:30PM - TBD PM)
+## April 24 (2:30PM - TBD PM)
 ### Steve, Justin, Dave
 
 ## April 23 (5:30PM - 7:00 PM)
