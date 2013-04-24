@@ -15,6 +15,10 @@
 
 - Fixed drawing issue with profile viewer (steven)
 - Started view info page (steve)
+- Worked on navbar (Justin)
+- Attempted to get adding friends working with server (Justin)
+- Worked on moment detail view controller (Adam)
+- Implemented moment saving for users with s3 buckets/folders (Adam)
 
 ## April 22 (8:00PM - 10:00PM)
 ### Dave and Tim
