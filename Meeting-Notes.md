@@ -16,6 +16,13 @@
 - Fixed drawing issue with profile viewer (steven)
 - Started view info page (steve)
 
+## April 22 (8:00PM - 10:00PM)
+### Dave and Tim
+
+- Finished friendships controller
+- Added email confirmation when requesting friends
+- Began integrating with RDS
+
 ## April 21 (12:00AM - 1:00 AM)
 ### Steve and Tim
 
