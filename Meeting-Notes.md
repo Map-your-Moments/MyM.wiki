@@ -11,7 +11,7 @@
 ### Meeting documentation only started beginning of April.
 
 ## April 24 (2:30PM - 5:00 PM)
-### Steve, Justin, Dave
+### Steve, Justin, and Dave
 
 - Got video moments to work (Steve)
 - Discussed how requests for friendships are made to server (Dave and Justin)
