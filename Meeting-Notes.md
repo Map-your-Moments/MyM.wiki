@@ -13,6 +13,10 @@
 ## April 24 (2:30PM - TBD PM)
 ### Steve, Justin, Dave
 
+- Got video moments to work (Steve)
+- Discussed how requests for friendships are made to server (Dave and Justin)
+- Got the functionality for adding a friend on the server to work through the app (Justin)
+
 ## April 23 (5:30PM - 7:00 PM)
 ### Steve, Justin and Adam
 
