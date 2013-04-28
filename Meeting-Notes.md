@@ -15,6 +15,8 @@
 
 - Debugged server errors for requesting array of user's friends (Dave and Justin)
 - Finished implementation of loading friends from server to FriendsList View Controller (Justin)
+- Fixed issues with server and removed unnecessary server code files from repository (Tim and Dave)
+- Worked on saving created moments to s3 bucket (Adam)
 
 ## April 24 (2:30PM - 5:00 PM)
 ### Steve, Justin, and Dave
