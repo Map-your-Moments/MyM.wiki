@@ -10,6 +10,12 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## April 28 (2:00PM - 5:00 PM)
+### Justin, Adam, Tim, and Dave
+
+- Debugged server errors for requesting array of user's friends (Dave and Justin)
+- Finished implementation of loading friends from server to FriendsList View Controller (Justin)
+
 ## April 24 (2:30PM - 5:00 PM)
 ### Steve, Justin, and Dave
 
