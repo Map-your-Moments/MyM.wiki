@@ -17,6 +17,7 @@
 - Finished implementation of loading friends from server to FriendsList View Controller (Justin)
 - Fixed issues with server and removed unnecessary server code files from repository (Tim and Dave)
 - Worked on saving created moments to s3 bucket (Adam)
+- Finished implementing confirmation emails for friend requests (Dave)
 
 ## April 24 (2:30PM - 5:00 PM)
 ### Steve, Justin, and Dave
