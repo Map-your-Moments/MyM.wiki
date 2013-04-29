@@ -15,6 +15,7 @@ The project has been divided into multiple features to work on concurrently. Mos
 * Local & Database Submission - Steve
 * Friends List - Justin
 * Moment View - Adam
+* About View - Marcelo
 * Login/Registration - Marcelo and Dave (all commits credited to Marcelo on git)
 * Verification Code and Welcome Email - Marcelo
 * Map Interface and NavBox - Adam and Justin
