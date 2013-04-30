@@ -10,6 +10,13 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## April 30 (4:00PM - 8:00PM)
+### Tim, Adam, Marcelo, Justin, and Steve
+
+- blah
+- blah
+- blah
+
 ## April 28 (2:00PM - 5:00 PM)
 ### Justin, Adam, Tim, and Dave
 
