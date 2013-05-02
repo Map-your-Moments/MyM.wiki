@@ -16,6 +16,7 @@
 - Major meeting to gauge status of the project, and the team members' engagement.
 - All major features wrapped up and merged to the main development branch.
 - Version 0.2.0 built and deployed.
+- App is now ready for the Student Achievement day.
 - Plans made for wrapping up the project for the class, and for an open source lifecycle afterwards.
 
 ## April 28 (2:00PM - 5:00 PM)
