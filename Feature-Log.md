@@ -14,6 +14,7 @@ The project has been divided into multiple features to work on concurrently. Mos
 * Profile & Settings View - Steve and Justin
 * Local & Database Submission - Steve
 * Friends List - Justin
+* Gravata Profile Picture - Marcelo
 * Moment View - Adam
 * About View - Marcelo
 * Login/Registration - Marcelo and Dave (all commits credited to Marcelo on git)
