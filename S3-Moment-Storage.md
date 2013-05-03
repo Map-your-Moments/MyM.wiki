@@ -9,8 +9,8 @@
 
 set Identifier:
 ```text
-latitude_longitude_timestamp
-(eg. 3.546318_-69.960938_1366135254)
+latitude_longitude_title_username_timestamp
+(eg. 3.546318_-69.960938_Bike Ride_adamc_1366135254)
 ```
 
 set Content-Type:
