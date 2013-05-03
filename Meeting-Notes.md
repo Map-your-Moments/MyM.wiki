@@ -10,6 +10,14 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## May 2 (7:30PM - 10:00PM)
+### Dave, Tim, and Justin
+
+- Added user request functionality to the server
+- Changed confirmation email templates
+- Added iPhone support for requesting all users and one user
+- Began final project report and project presentation
+
 ## April 30 (4:00PM - 8:00PM)
 ### Tim, Adam, Marcelo, Justin, and Steve
 
