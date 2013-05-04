@@ -11,7 +11,8 @@ The project has been divided into multiple features to work on concurrently. Mos
 
 * Server Code - Ruby, Rails backend - Dave and Tim (due to Tim setting up ssh keys, all commits will be authored to him : as of April 7, both have contributed even amount to development)
 * Moment Creation Views - XCode - Steve
-* Profile & Settings View - Steve and Justin
+* User Profile View - Steve and Justin
+* Friend Profile View - Justin
 * Local & Database Submission - Steve
 * Friends List - Justin
 * Gravata Profile Picture - Marcelo
