@@ -47,4 +47,4 @@ The iOS application was built using XCode 4. The .xcodeproj in the repository sh
 The backend is a collection of AWS resources: an EC2 instance running a custom Rails application, an RDS instance for user account management, an S3 bucket to store user content, an SES sender for mail delivery, and IAM to manage access to these resources across the iOS and Rails applications.
 
 ## Experience and Conclusions
-Each team mate submitted two essays individually to the Canvas Dropbox.
+Each teammate submitted two essays individually to the Canvas Dropbox.
