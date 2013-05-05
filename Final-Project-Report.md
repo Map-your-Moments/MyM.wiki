@@ -47,14 +47,4 @@ The iOS application was built using XCode 4. The .xcodeproj in the repository sh
 The backend is a collection of AWS resources: an EC2 instance running a custom Rails application, an RDS instance for user account management, an S3 bucket to store user content, an SES sender for mail delivery, and IAM to manage access to these resources across the iOS and Rails applications.
 
 ## Experience and Conclusions
-"Each team member will submit in the appropriate Canvas dropbox:
-1. An individual two-page description of the project management structure and
-reflection on the experience of working on this project, particularly as part of a collaborative team. Include references to the team organization, things you learned as a result of the project, difficulties and challenges faced, particularly with the collaboration aspect and how they were overcome.
-2. An individual two-page reflection on the lessons learned through the experience of working on the project."
-
-- Adam Cumiskey [collaboration]() [reflection]()
-- Dave Hand [collaboration]() [reflection]()
-- Tim Honeywell [collaboration]() [reflection]()
-- Marcelo Mazzotti Paes de Almeida [collaboration]() [reflection]()
-- Justin Wagner [collaboration]() [reflection]()
-- Steve Zilberberg [collaboration]() [reflection]()
+Each team mate submitted two essays individually to the Canvas Dropbox.
