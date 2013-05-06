@@ -10,6 +10,13 @@
 ### Regular weekly meetings have been taking place since mid February.
 ### Meeting documentation only started beginning of April.
 
+## May 5 (1:00PM - 6:00PM)
+### Everyone
+
+- Updated documentation
+- Discussed power point presentation and demo
+- Put finishing touches on final application code
+
 ## May 2 (7:30PM - 10:00PM)
 ### Dave, Tim, and Justin
 
