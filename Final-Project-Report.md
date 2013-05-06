@@ -274,7 +274,17 @@ If the user clicks the video moment button, the moment initializes the camera in
 
 [Create Moment Video](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentVideo.PNG)
 
+There is error checking to protect from incorrect moment entries. If the user tries to create a picture/video moment and then cancels the camera view, a no content view is created to give the user an opportunity to restart the camera without having to exit the view.
 
+[Create Moment Video/Picture without Content](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentNoContent.PNG)
+
+There is also protection against a user submitting a moment without content.
+
+[Create Moment No Content Submission](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentNoContent_warning.PNG)
+
+
+
+ 
 
 
 #### Display Moment
