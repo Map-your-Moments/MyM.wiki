@@ -1,10 +1,10 @@
-[Home]() //
-[Project Documents](wiki/Project-Documents) //
-[Developers](wiki/Developers) //
-[Technical Strategy](wiki/Technical-Strategy) //
-[Guides](wiki/Guides) //
-[Meeting Notes](wiki/Meeting-Notes) //
-[Feature Log](wiki/Feature-Log)
+[Home](Home) //
+[Project Documents](Project-Documents) //
+[Developers](Developers) //
+[Technical Strategy](Technical-Strategy) //
+[Guides](Guides) //
+[Meeting Notes](Meeting-Notes) //
+[Feature Log](Feature-Log)
 * * *
 
 ## Documents
@@ -14,7 +14,7 @@
 - Requirements Modeling & Analysis: ([.pdf](https://github.com/Map-your-Moments/MyM/blob/master/Documentation/iOSStageII.pdf), [.gdoc](https://docs.google.com/document/d/14tJf9eFZSZZrKsZPTCentSrplZ2yfZxz7MlDCaYrJmY/edit))
 - Design Document: ([.pdf](https://github.com/Map-your-Moments/MyM/blob/master/Documentation/iOSStageIII.pdf), [.gdoc](https://docs.google.com/document/d/1HAL7GETI97ropugsfTq_nMxlwm9s-3fyktgOUQhU6eQ/edit))
 - Project Update: ([.pdf](https://github.com/Map-your-Moments/MyM/blob/master/Documentation/MyM-Project-Update.pdf), [.gdoc](https://docs.google.com/presentation/d/1HotOhEp-7ptUkBX3NMATZvOe8oqsKpjsLC0lD6hea_8/edit?usp=sharing))
-- Final Report: ([wiki][wiki/Final-Project-Report])
+- Final Report: ([wiki](Final-Project-Report))
 - Final Presentation: ([.gslides](https://docs.google.com/presentation/d/1LcdQPnaHu3rvmhBHtQPm7TQupVH1sKybaNpMXR2wQs0/edit#slide=id.p))
 
 ## Interface Pictures

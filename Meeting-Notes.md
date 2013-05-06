@@ -1,10 +1,10 @@
-[Home]() //
-[Project Documents](wiki/Project-Documents) //
-[Developers](wiki/Developers) //
-[Technical Strategy](wiki/Technical-Strategy) //
-[Guides](wiki/Guides) //
-[Meeting Notes](wiki/Meeting-Notes) //
-[Feature Log](wiki/Feature-Log)
+[Home](Home) //
+[Project Documents](Project-Documents) //
+[Developers](Developers) //
+[Technical Strategy](Technical-Strategy) //
+[Guides](Guides) //
+[Meeting Notes](Meeting-Notes) //
+[Feature Log](Feature-Log)
 * * *
 
 ##### Regular weekly meetings have been taking place since mid February.
@@ -180,4 +180,4 @@ Worked with Marcelo to finalize verification code and AWS interaction with Dynam
 Continued work on moment creation. Developed a testing apparatus to determine types of moments to create. Became familiarized with the with data structure changes that have implemented. Reduced previously done work into a generic class. View still has minor bugs which will be squashed and sound and video implementation is still needed as well as overall sharing functionality.
 
 ### Tim Honeywell
-Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here][wiki/The-MyM-Backend].) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.
+Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here](The-MyM-Backend).) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.

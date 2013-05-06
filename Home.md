@@ -1,10 +1,10 @@
-[Home]() //
-[Project Documents](wiki/Project-Documents) //
-[Developers](wiki/Developers) //
-[Technical Strategy](wiki/Technical-Strategy) //
-[Guides](wiki/Guides) //
-[Meeting Notes](wiki/Meeting-Notes) //
-[Feature Log](wiki/Feature-Log)
+[Home](Home) //
+[Project Documents](Project-Documents) //
+[Developers](Developers) //
+[Technical Strategy](Technical-Strategy) //
+[Guides](Guides) //
+[Meeting Notes](Meeting-Notes) //
+[Feature Log](Feature-Log)
 * * *
 
 MyM is a digital travelogue designed to revolutionize the way users submit content to social media. Designed for both heavy vacationers and the average user, MyM utilizes iOS functionality and Amazon Web Services to provide users with a unique experience.
