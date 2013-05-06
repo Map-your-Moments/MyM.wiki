@@ -4,8 +4,10 @@
 [Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) //
 [Guides](https://github.com/srz2/CSC470/wiki/Guides) //
 [Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
-[Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log) // [Final Report](https://github.com/srz2/CSC470/wiki/Final-Project-Report)
+[Feature Log](https://github.com/srz2/CSC470/wiki/Feature-Log) //
+[Final Report](https://github.com/srz2/CSC470/wiki/Final-Project-Report)
 * * *
+
 # MyM
 _"Map your moments."_
 
@@ -24,7 +26,85 @@ _"Map your moments."_
 "This consists of the documents submitted for Stage II, with revisions clearly identified."
 
 ## Elaboration: Design
-"This consists of the documents submitted for Stage III, with revisions clearly identified."
+*Final report was edited for grammar and consistent clarity. No significant changes were made aside from updated interface images and diagrams.*
+
+[Original report](https://github.com/srz2/CSC470/raw/master/Documentation/iOSStageIII.pdf)
+
+Shneiderman’s Eight Golden Rules of Interface Design are a set of standards that should be taken into account with all design projects in order to strive to make the best quality project. These standards are relevant in our project because as projects like ours become more streamlined, such as in a mobile device, the speed and quality of a solution become more and more important. Thinking about the eight rules helps us plan our project to deliver a high quality end result. The rules relate to: consistency, quick use through shortcuts, informative feedback, dialog closure, elegant error handling, reversal of actions, locus of control, and reduced short term memory load. As each of these rules are explained further below, it becomes more apparent how these qualities are not only necessary in a project like ours, but also how most of what they encompass should be expected.
+
+### 1 - Strive for consistency
+Consistent sequences of actions should be required in similar situations; identical terminology should be used in prompts, menus, and help screens; and consistent commands should be employed throughout.
+
+By keeping our visual and interaction design consistent with other iOS applications, we ensure that the learning curve is going to be easier and that the user will enjoy using the application. As a result, the chance of the user not knowing what a specific button does is reduced. The idea is to build an application that is easy to learn and master.
+
+By keeping a consistent visual and interaction design within the application, we ensure the user will always get the expected result out of an action.
+
+For example, we have the “Log In” screen, which looks like any other Log In screen. This ensures that the user will be familiar with what is presented to him, reducing the learning time.
+
+An example of consistency within the MyM application is the screen to post a new Moment. The screens to post new Moments will look similar, regardless of the content the user posts. The only difference is the top half of the screen, which is going to depend on what kind of Moment the user wants to post. This is beneficial because the user will be familiar with the screen layout.
+
+### 2 - Enable frequent users to use shortcuts
+As the frequency of use increases, so do the user’s desires to reduce the number of interactions and to increase the pace of interaction. Abbreviations, function keys, hidden commands, and macro facilities are very helpful to an expert user.
+
+We want users to keep using our solution, which is why we are are offering every functionality two or three taps away. We will also implement swipe actions, that are fast and intuitive to be used as shortcuts to common tasks.
+As an example we have the little menu at the very bottom, that once it is clicked it will expand into three options: share picture, note or video. This is really practical and save us a lot of space in the screen and let the user focus on what is important. On the right we have an example of the swiping menu that will provide fast access to main features.
+
+The application will utilize a swiping menu on the left that gives the user access to all main functionalities.
+
+### 3 - Offer informative feedback
+For every operator action, there should be some system feedback. For frequent and minor actions, the response can be modest, while for infrequent and major actions, the response should be more substantial.
+
+The application will be using a mix of colors, animations and pop-ups to give feedback to the user, leaving no ambiguity regarding the status of the action.
+The user will always have full control of their actions. At many points we will offer the user the ability to cancel the current process.
+
+A third party library AJNotificationView will be used to display warnings and error messages effectively without being distracting. 
+
+### 4 - Design dialog to yield closure
+Sequences of actions should be organized into groups with a beginning, middle, and end. The informative feedback at the completion of a group of actions gives the operators the satisfaction of accomplishment, a sense of relief, the signal to drop contingency plans and options from their minds, and an indication that the way is clear to prepare for the next group of actions.
+
+Our application has three major action sequences available to the user: sharing a moment, adding a friend, and viewing a moment. All main action sequences end with the user viewing the main map screen or an appropriate AJNotification. Users will be directed through the action sequences if they so choose, but will know they have completed their chosen action when the map reappears with new content or they receive a notification.
+
+### 5 - Offer simple error handling
+As much as possible, design the system so the user cannot make a serious error. If an error is made, the system should be able to detect the error and offer simple, comprehensible mechanisms for handling the error.
+
+There will be a large amount of redundancy built into the application to assure that serious errors are not incurred. Moments, for instance, will not be able to be shared with anything less than the required amount of content.
+
+Another issue is network connectivity. Although not necessarily under the user’s control, the app should not allow the user to enter or access content without a stable network connection. If it did, the user could encounter the frustrating case of a hanging or unresponsive app. If the user loses a network connection, the application will gracefully save its state, including any existing user input, and display a modal notifying the user of the dropped connection.
+
+### 6 - Permit easy reversal of actions
+This feature relieves anxiety, since the user knows that errors can be undone; it thus encourages exploration of unfamiliar options. The units of reversibility may be a single action, a data entry, or a complete group of actions.
+
+Users will always be able to undo their actions. The application will allow the user to: edit account, remove moment, and remove account. This will let users fix/undo any undesired actions.
+
+### 7 - Support internal locus of control
+Experienced operators strongly desire the sense that they are in charge of the system and that the system responds to their actions. Design the system to make users the initiators of actions rather than the responders.
+
+The default state of the application is the map view, displaying the user’s and their friends’ moments. The map view will not change unless the user takes an action: posting a moment, navigating the map, or opening up one of the menu options. If the user posts a moment, the map will zoom to the new moment. If the user navigates the map, it will respond appropriately. The application will at no time bother the user to attend to notifications, bug them to post something, or otherwise get in the way of the user’s experience. It will simply display appropriate options at each point in time, making them available yet unobtrusive.
+
+### 8 - Reduce short-term memory load
+The limitation of human information processing in short-term memory requires that displays be kept simple, multiple page displays be consolidated, window-motion frequency be reduced, and sufficient training time be allotted for codes, mnemonics, and sequences of actions.
+
+A user only ever has to worry about one action at a time, and each action is walked through in a logical order, so the user only has to input one thing at a time.
+
+A user is always doing only one of the following:
+Sharing a moment
+Viewing the map
+Viewing a moment
+Viewing Friends
+Editing the settings / profile
+
+- Class Diagrams
+- View Controller Class Design Diagrams
+- Model Class Design Diagrams
+- System Sequence Diagrams
+- Sign In
+- Register New User
+- Map
+- Friends List
+- Add Friend 
+- Profile & Settings
+- Create Moment
+- View Moment
 
 ## Construction: Implementation
 The source code for the MyM project, along with its documentation, can be found in this [Github repository](https://github.com/srz2/CSC470).
@@ -38,15 +118,111 @@ _How does this apply to us? Does it?_
 The source code for the MyM project, along with its documentation, can be found in this [Github repository](https://github.com/srz2/CSC470).
 
 ## Transition: User Instructions
-"This consists of a brief write-up or 'manual' on the use of the system."
 
-There are two main components to the MyM application: an iOS application, and a backend running on Amazon Web Services.
+### MyM Manual - DEVELOPER
+There are two components to the MyM application: an iOS application, and a backend running on Amazon Web Services.
 
 The iOS application was built using XCode 4. The .xcodeproj in the repository should be able to be used by anyone else using XCode 4.
 
-The backend is a collection of AWS resources: an EC2 instance running a custom Rails application, an RDS instance for user account management, an S3 bucket to store user content, an SES sender for mail delivery, and IAM to manage access to these resources across the iOS and Rails applications.
+The backend is a collection of AWS resources: an EC2 instance running a custom Rails application, an RDS instance for user account management, an S3 bucket to store user content, an SES sender for mail delivery, and IAM to manage access to these resources across the iOS and Rails applications. A guide to getting these resources up and running together can be found [here][The-MyM-Backend], and is duplicated below for convenience.
 
-### MyM Manual - PUBLIC USER
+#### EC2
+
+The MyM backend is a Rails server running on EC2, specifically, an EC2 micro instance running the Amazon Linux AMI. Rails accesses RDS and SES resources using IAM.
+
+To prep a fresh AMI for use, use the following guide. Substitute appropriate current version numbers as necessary.
+
+``` bash
+// update defaults
+sudo yum update
+
+// install basics
+sudo yum install git
+sudo yum install gcc
+sudo yum install gcc-c++
+sudo yum install make.x86_64
+sudo yum install openssl097a.x86_64
+sudo yum install openssl-static.x86_64
+sudo yum install python-devel
+sudo yum install sqlite-devel
+
+// install rvm
+bash -s stable < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer)
+echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bash_profile
+source ~/.bash_profile
+rvm install 1.9.3 && rvm use 1.9.3 (workaround if fails because of patch - run "rvm get head" and then "rvm install 1.9.3 --autolibs=3")
+rvm rubygems latest
+
+// install mym dependancies
+gem install aws-sdk
+gem install rails
+gem install therubyracer
+```
+
+##### Rails
+
+The Rails runtime environment is set in ```~/.bash_profile```.
+
+Running the server in detached mode:
+```bash
+rails s -d 
+```
+
+Kill a detached server:
+```bash
+cat tmp/pids/server.pid
+kill -9 [pid]
+rm tmp/pids/server.pid
+```
+
+#### SES
+
+For SES functionality an SES verified sending address will need to be setup, ideally with "production access" sending limits (10k/day, 5/s). This address can then be used within Rails (```app/mailers/user_mailer.rb```) to send the welcome and friend request emails.
+
+#### RDS
+
+SQLite is fine for the testing and development environments in Rails, but for production, an RDS instance should be provisioned.
+
+MyM is currently using a 5GB db.t1.micro running MySQL, but of course this is flexible.
+
+Once the instance is available (it can take ~20mins to become accessible after provisioning), the ```config/database.yml``` can be edited to access RDS for production. Don't put the access credentials directly in the YAML though: set them in your ```~/.bash_profile``` (or equivalent).
+
+#### S3
+
+No setup is required on for S3 aside from provisioning a bucket and changing the references to that bucket in the iOS code. For interest's sake, however here is the information on how S3 storage is organized.
+
+Moment data is stored flat in an S3 bucket as follows:
+
+set Identifier:
+```text
+latitude_longitude_title_username_timestamp
+(eg. 3.546318_-69.960938_Bike Ride_adamc_1366135254)
+```
+
+set Content-Type:
+```text
+image/png
+audio/mpeg
+video/mp4
+text/plain
+```
+
+set Caption:
+```text
+lalala
+```
+
+This schema is used so that the mapview only has to query S3. When a user wants to view a moment in more detail, the additional data (namely, comments) will be accessed from RDS via the Rails server.
+
+#### IAM
+
+IAM is used throughout the application ecosystem to manage access to the various AWS resources.
+
+A user profile should be set up to limit the server's access to RDS and SES, and a similar arrangement should be made with iOS's access to S3.
+
+iOS accesses the core MyM functionality through HTTP requests, so it's access is inherently limited. By keeping core functionality within the AWS infrastructure, we can maximize security and reduce possible entrypoints for malicious attacks.
+
+### MyM Manual - USER
 
 When you first open the application you will be brought to the Sign In View.
 
@@ -78,7 +254,7 @@ This view displays a list of all users currently registered on MyM. A user can o
 [Add Friend](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/NewFriendRequest.png)
 
 #### Account Settings
-The account settings view will display the user’s profile picture, username, password length, email, and friend count. By clicking on either the password or email field the user can change their email by confirming their current password and then inputting the new password or email. A user can click the field displaying their friend count to display their friends list. Finally, the user can delete their account permanently by clicking the delete account button at the bottom of the view and confirming the deletion. If a user deletes their account they will be forcibly moved to the sign in screen.  
+The account settings view will display the user’s profile picture, username, password length, email, and friend count. By clicking on either the password or email field the user can change their email by confirming their current password and then inputting the new password or email. A user can click the field displaying their friend count to display their friends list. Finally, the user can delete their account permanently by clicking the delete account button at the bottom of the view and confirming the deletion. If a user deletes their account they will be forcibly moved to the sign in screen.
 
 [Account Settings](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/Settings.png)
 
@@ -90,7 +266,6 @@ ADD HERE STEVE
 #### Display Moment
 
 ADD HERE STEVE
-
 
 ## Experience and Conclusions
 Each teammate submitted two essays individually to the Canvas Dropbox.
