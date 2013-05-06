@@ -11,7 +11,9 @@
 
 We will follow this exact [practice](http://nvie.com/posts/a-successful-git-branching-model/) in developing, fixing, and deploying our application. ([summary .pdf](https://github.com/srz2/CSC470/blob/master/Documentation/Git-branching-model.pdf))
 
-A [general suggestion](http://boxen.github.com/) for streamlining development on OSX is [Boxen](https://github.com/boxen/our-boxen). Boxen can eliminate a lot of headache.
+(In retrospect, [this model](http://scottchacon.com/2011/08/31/github-flow.html) would have probably reduced enormous amounts of headache)
+
+A [general suggestion](http://boxen.github.com/) for streamlining development on OSX is [Boxen](https://github.com/boxen/our-boxen). Boxen can eliminate a lot of headache. Seriously. It's magical.
 
 ### Issue tracker protocol
 
