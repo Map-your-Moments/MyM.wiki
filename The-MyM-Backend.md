@@ -5,6 +5,7 @@
 [Guides](https://github.com/srz2/CSC470/wiki/Guides) //
 [Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
 [Feature Log](https://github.com/srz2/CSC470/wiki/Feature-Log)
+[Final Report](https://github.com/srz2/CSC470/wiki/Final-Project-Report)
 * * *
 
 # EC2
