@@ -679,8 +679,7 @@ Sequences of actions should be organized into groups with a beginning, middle, a
 
 Our application has three major action sequences available to the user: sharing a moment, adding a friend, and viewing a moment. All main action sequences end with the user viewing the main map screen or an appropriate AJNotification. Users will be directed through the action sequences if they so choose, but will know they have completed their chosen action when the map reappears with new content or they receive a notification.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%">
-
+<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%"> 
 <img src="http://tfhoneywell.com/media/MyM-wiki/PasswordsNotEqual.png" width="30%">
 
 ### 5 - Offer simple error handling
@@ -697,8 +696,7 @@ This feature relieves anxiety, since the user knows that errors can be undone; i
 
 Users will always be able to undo their actions. The application will allow the user to: edit account, remove moment, and remove account. This will let users fix/undo any undesired actions.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/ChangePassword.png" width="30%">
-
+<img src="http://tfhoneywell.com/media/MyM-wiki/ChangePassword.png" width="30%"> 
 <img src="http://tfhoneywell.com/media/MyM-wiki/ChangePasswordNew.png" width="30%">
 
 ### 7 - Support internal locus of control
