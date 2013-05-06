@@ -1,10 +1,10 @@
 [Home]() //
-[Project Documents](Project-Documents) //
-[Developers](Developers) //
-[Technical Strategy](Technical-Strategy) //
-[Guides](Guides) //
-[Meeting Notes](Meeting-Notes) //
-[Feature Log](Feature-Log)
+[Project Documents](wiki/Project-Documents) //
+[Developers](wiki/Developers) //
+[Technical Strategy](wiki/Technical-Strategy) //
+[Guides](wiki/Guides) //
+[Meeting Notes](wiki/Meeting-Notes) //
+[Feature Log](wiki/Feature-Log)
 * * *
 
 ###Project management
@@ -28,7 +28,7 @@ A [general suggestion](http://boxen.github.com/) for streamlining development on
 
 We will follow [semantic versioning](http://semver.org/).
 
-### [Resources](AWS-Resource-Management)
+### [Resources](wiki/AWS-Resource-Management)
 
 ###Code styling
 

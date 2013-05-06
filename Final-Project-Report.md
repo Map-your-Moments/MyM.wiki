@@ -1,42 +1,42 @@
 [Home]() //
-[Project Documents](Project-Documents) //
-[Developers](Developers) //
-[Technical Strategy](Technical-Strategy) //
-[Guides](Guides) //
-[Meeting Notes](Meeting-Notes) //
-[Feature Log](Feature-Log)
+[Project Documents](wiki/Project-Documents) //
+[Developers](wiki/Developers) //
+[Technical Strategy](wiki/Technical-Strategy) //
+[Guides](wiki/Guides) //
+[Meeting Notes](wiki/Meeting-Notes) //
+[Feature Log](wiki/Feature-Log)
 * * *
 
 # MyM
 _"Map your moments."_
 
-- [Developers](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#developers)
-- [Inception: Objectives and Overview](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#inception-objectives-and-overview)
-    - [Problem Statement](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#problem-statement)
-    - [Objective of System/Description of End Product](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#objective-of-system--description-of-end-product)
-    - [Importance and Need of Product](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#importance-and-need-of-product)
-    - [Similar Systems](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#similar-systems)
-    - [Innovation](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#innovation)
-    - [Computer Science Concepts and Technologies to Learn](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#computer-science-concepts-and-technologies-to-learn)
-    - [Diagrammatic Representation](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#diagrammatic-representation)
-    - [Other Possible Applications](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#other-possible-applications)
-- [Elaboration: Requirements Modeling and Analysis](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#elaboration-requirements-modeling-and-analysis)
-    - [Legal Issues](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#legal-issues)
-    - [Possible Applications of the System](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#possible-applications-of-the-system)
-    - [Use Case Diagram](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#use-case-diagram-for-system)
-    - [Use Case Descriptions](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#use-case-descriptions)
-    - [Mockup Images](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#mock-up-images)
-- [Elaboration: Design](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#elaboration-design)
-    - [Golden Rules](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#1---strive-for-consistency)
-    - [Class Diagrams](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#class-diagrams)
-    - [System Sequence Diagrams](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#system-sequence-diagrams)
-- [Construction: Implementation](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#construction-implementation)
-- [Construction: Testing](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#construction-testing)
-- [Transition: Maintenance](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#transition-maintenance)
-- [Transition: User Instructions](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#transition-user-instructions)
-    - [Developer Manual](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#mym-manual---developer)
-    - [User Manual](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#mym-manual---user)
-- [Experience and Conclusions](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#experience-and-conclusions)
+- [Developers](wiki/Final-Project-Report#developers)
+- [Inception: Objectives and Overview](wiki/Final-Project-Report#inception-objectives-and-overview)
+    - [Problem Statement](wiki/Final-Project-Report#problem-statement)
+    - [Objective of System/Description of End Product](wiki/Final-Project-Report#objective-of-system--description-of-end-product)
+    - [Importance and Need of Product](wiki/Final-Project-Report#importance-and-need-of-product)
+    - [Similar Systems](wiki/Final-Project-Report#similar-systems)
+    - [Innovation](wiki/Final-Project-Report#innovation)
+    - [Computer Science Concepts and Technologies to Learn](wiki/Final-Project-Report#computer-science-concepts-and-technologies-to-learn)
+    - [Diagrammatic Representation](wiki/Final-Project-Report#diagrammatic-representation)
+    - [Other Possible Applications](wiki/Final-Project-Report#other-possible-applications)
+- [Elaboration: Requirements Modeling and Analysis](wiki/Final-Project-Report#elaboration-requirements-modeling-and-analysis)
+    - [Legal Issues](wiki/Final-Project-Report#legal-issues)
+    - [Possible Applications of the System](wiki/Final-Project-Report#possible-applications-of-the-system)
+    - [Use Case Diagram](wiki/Final-Project-Report#use-case-diagram-for-system)
+    - [Use Case Descriptions](wiki/Final-Project-Report#use-case-descriptions)
+    - [Mockup Images](wiki/Final-Project-Report#mock-up-images)
+- [Elaboration: Design](wiki/Final-Project-Report#elaboration-design)
+    - [Golden Rules](wiki/Final-Project-Report#1---strive-for-consistency)
+    - [Class Diagrams](wiki/Final-Project-Report#class-diagrams)
+    - [System Sequence Diagrams](wiki/Final-Project-Report#system-sequence-diagrams)
+- [Construction: Implementation](wiki/Final-Project-Report#construction-implementation)
+- [Construction: Testing](wiki/Final-Project-Report#construction-testing)
+- [Transition: Maintenance](wiki/Final-Project-Report#transition-maintenance)
+- [Transition: User Instructions](wiki/Final-Project-Report#transition-user-instructions)
+    - [Developer Manual](wiki/Final-Project-Report#mym-manual---developer)
+    - [User Manual](wiki/Final-Project-Report#mym-manual---user)
+- [Experience and Conclusions](wiki/Final-Project-Report#experience-and-conclusions)
 
 ### Developers
 - Adam Cumiskey (adam.cumiskey@gmail.com)
