@@ -270,6 +270,12 @@ If the user clicks the video moment button, the moment initializes the camera in
 
 [Create Moment Text](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentText.PNG)
 
+[Create Moment Picture](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentPicture.PNG)
+
+[Create Moment Video](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentVideo.PNG)
+
+
+
 
 #### Display Moment
 
