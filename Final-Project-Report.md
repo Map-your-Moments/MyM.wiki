@@ -52,6 +52,7 @@ When you first open the application you will be brought to the Sign In View.
 
 #### Sign In
 At the bottom of the view is a button to create a new MyM account called Register. Clicking this button will send the user to the Register View (see below for intstructions).  Next to the Register button is an up arrow surrounded in a white square. Swiping up from this arrow will display a scrollable About View, which explains MyM, provides the names of the developers, and gives a list of third-party libraries used. Once you have registered an account, you can input your username and password into the appropriate text boxes and click Log In to log in to your account. 
+
 [Sign In](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/LogIn.png)
 
 #### Register
