@@ -698,6 +698,7 @@ This feature relieves anxiety, since the user knows that errors can be undone; i
 Users will always be able to undo their actions. The application will allow the user to: edit account, remove moment, and remove account. This will let users fix/undo any undesired actions.
 
 <img src="http://tfhoneywell.com/media/MyM-wiki/ChangePassword.png" width="30%">
+
 <img src="http://tfhoneywell.com/media/MyM-wiki/ChangePasswordNew.png" width="30%">
 
 ### 7 - Support internal locus of control
@@ -723,8 +724,8 @@ Editing the settings / profile
 ![Alt text](http://tfhoneywell.com/media/MyM-wiki/ViewControllerClassDiagrams.png)
 
 #### Model Class Design Diagrams
-<img src="http://tfhoneywell.com/media/MyM-wiki/ContentClassDiagram.png" width="30%">
-<img src="http://tfhoneywell.com/media/MyM-wiki/UserClassDiagram.png" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/ContentClassDiagram.png" width="30%"> 
+<img src="http://tfhoneywell.com/media/MyM-wiki/UserClassDiagram.png" width="30%"> 
 <img src="http://tfhoneywell.com/media/MyM-wiki/MomentClassDiagram.png" width="30%">
 
 #### System Sequence Diagrams
