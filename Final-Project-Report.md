@@ -80,7 +80,7 @@ To complete this project our group will have to learn and use various new tools 
 
 ### Diagrammatic Representation:
 
-[IMAGE]
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/proposal-diagram.png)
 
 ### Other Possible Applications: 
 There are several additional applications for this project, including selling houses, travel guides/agents, and tracking band/celebrity tours. House agents could use the application to advertise houses for sale in the area. Travel guides or agents could use the application to promote various vacations and what different spots have to offer. Both house and travel agents could use the application to communicate with potential customers. Bands and celebrities could use the application to post content from tours or vacations so that users can track their day to day activities.
@@ -588,51 +588,51 @@ Scenario:
 
 ### Mock Up Images:
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-login.png)
 
 In the login screen, the user will be able to login to an existing account, or register for a new account on the top left. At the bottom left, the user can access the About information.
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-settings.png)
 
 This is the settings screen. Users can access and change information about their account such as their password in the Account tab. You can delete your account inside the General tab. The Sharing tab allows the user to set their options for sharing their maps and their moments. The Privacy tab allows a user to set who can view and follow their Maps and information about their account. The Notifications tab allows a user to set what notifications will be shown to them in their recent activity. Notifications could also be sent to a phone or an email. The Security tab allows a user to set up more authentication steps for logging into their account. The About tab displays information about the app, such as copyright information and the names of the app’s creators. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-map.png)
 
 This is the main Map page that a user will see upon successful login. The - symbol will be a + on start up, but can be expanded to display the various methods of adding moments to your Map.
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-moment.png)
 
 A user can click on a moment on their Map or their friends’ Maps to display the moment as seen above. The user can click the small blue arrow to bring up more detailed information about the moment such as comments and tags. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-menu.png)
 
 Swiping left to right brings up a menu of various options for the user to access. The user can view their profile information, view a listing of their trips, view their recent activities (notifications), view their friends list (includes who they are following), view their settings, and sign out from the session. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-filter.png)
 
 Swiping right to left brings up a list of all of the user’s friends and people they follow. Using the search bar they can search for a specific friend. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-friends.png)
 
 This is the menu that appears when a user chooses Friends List from the menu shown by swiping right to left on the main Map screen. A user can click the top left icon to return to the map and can use the dropdown menu in the top right to filter between friends, followers, and people you are following. The search bar can be used to find a specific person. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-camera.png)
 
 This is the built in camera interface that launches when a user chooses to create a new picture/video moment from the expanded icon menu on the main Map. The options button allows a user to set flash to be on/off/auto, to switch between the front and back camera, and to turn gridding on/off. The bottom left arrow icon returns the user to the main Map. clicking the camera icon takes a picture whereas clicking the red dot starts a video recording. The picture icon in the bottom left allows a user to choose an image/video from their pre-existing camera roll. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-post.png)
 
 After a photo has been taken for a created moment, the user chooses to add a caption, tag any friends, and selects a trip to add the moment to. Sharing the moment finishes its creation and pressing back exits the creation of the moment.
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-note.png)
 
 This is the screen that a user is taken to when choosing to create a “note” moment. The user can type the note, add a caption, tags friends, and select a trip to add it to. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-comments.png)
 
 This is the screen that is shown when a user clicks the small blue arrow after clicking a moment on a map. The moment is displayed and the caption, friend tags, and comments are shown. A user or friend can create a new comment about the moment and the owner of the moment can edit its information. 
 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/MyMUseCase.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/mockup-confirm.png)
 
 This is the screen is when you select a user from the search list that is still not your friend. You won't be able to see the map unless the other person accepts your friend's frequent. If the user don't accept friend'’ request, only followers, you are going to be able to follow the user instead of friending him.
 
@@ -727,31 +727,30 @@ Editing the settings / profile
 ![Alt text](http://tfhoneywell.com/media/MyM-wiki/MomentClassDiagram.png)
 
 #### System Sequence Diagrams
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
 
 #### Sign In
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-signin.png)
 
 #### Register New User
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-register.png)
 
 #### Map
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-map.png)
 
 #### Friends List
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-friends.png)
 
 #### Add Friend 
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-addfriend.png)
 
 #### Profile & Settings
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-profsetts.png)
 
 #### Create Moment
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-momcr.png)
 
 #### View Moment
-![Alt text](http://tfhoneywell.com/media/MyM-wiki/.png)
+![Alt text](http://tfhoneywell.com/media/MyM-wiki/seq-momv.png)
 
 
 
@@ -973,19 +972,19 @@ If the user clicks the picture moment button, the moment initializes the camera 
 
 If the user clicks the video moment button, the moment initializes the camera in order to take a video. The video has a time limit size of 5 seconds. After taking a video, the video is selected and then loaded and prepared to a movie player. This allows the movie to be played if desired. Also after taking the video, a thumnail is created and presented to the user as done in the photo moment. Like the photo moment, clicking on this thumbnail will allow the user to retake a video or click the submit button (after filling out at least a caption for the moment) to successfully create a new video moment.
 
-[Create Moment Text](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentText.PNG)
+![Create Moment Text](http://tfhoneywell.com/media/MyM-wiki/createMomentText.PNG)
 
-[Create Moment Picture](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentPicture.PNG)
+![Create Moment Picture](http://tfhoneywell.com/media/MyM-wiki/createMomentPicture.PNG)
 
-[Create Moment Video](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentVideo.PNG)
+![Create Moment Video](http://tfhoneywell.com/media/MyM-wiki/createMomentVideo.PNG)
 
 There is error checking to protect from incorrect moment entries. If the user tries to create a picture/video moment and then cancels the camera view, a no content view is created to give the user an opportunity to restart the camera without having to exit the view.
 
-[Create Moment Video/Picture without Content](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentNoContent.PNG)
+![Create Moment Video/Picture without Content](http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent.PNG)
 
 There is also protection against a user submitting a moment without content.
 
-[Create Moment No Content Submission](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentNoContent_warning.PNG)
+![Create Moment No Content Submission](http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent_warning.PNG)
 
 #### Display Moment
 
@@ -993,15 +992,15 @@ This view is called by the main map view. Once a user selects a moment pin, they
 
 This view is only meant to view the moments, not to edit the information but in some cases, depending on the moment type, the user can interact with the moment viewer. If the moment text is longer than the view, the user may scroll the text view to see the remaining text. If a video view is present, the user may tap the play button at the top, which is where the moment content normally is in order to play the video. There is no user interaction, other than moment deletion, for viewing pictures.
 
-[View Moment Text](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentText.PNG)
+![View Moment Text](http://tfhoneywell.com/media/MyM-wiki/viewMomentText.PNG)
 
-[View Moment Picture](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentPicture.PNG)
+![View Moment Picture](http://tfhoneywell.com/media/MyM-wiki/viewMomentPicture.PNG)
 
-[View Moment Video](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentVideo.PNG)
+![View Moment Video](http://tfhoneywell.com/media/MyM-wiki/viewMomentVideo.PNG)
 
 In order to delete the moment, a user must first be the owner of the moment. Once entering the moment viewer, the user can scroll to the bottom of the view to the delete button. Once clicking the button, the user must confirm there deletion. Moment deletion is permanent.
 
-[View Moment Delete Confirmation](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentDelete.PNG)
+![View Moment Delete Confirmation](http://tfhoneywell.com/media/MyM-wiki/viewMomentDelete.PNG)
 
 
 
