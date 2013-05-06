@@ -1,10 +1,10 @@
-[Home](https://github.com/srz2/CSC470/wiki) //
-[Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) //
-[Developers](https://github.com/srz2/CSC470/wiki/Developers) //
-[Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) //
-[Guides](https://github.com/srz2/CSC470/wiki/Guides) //
-[Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
-[Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log) // [Final Report](https://github.com/srz2/CSC470/wiki/Final-Project-Report)
+[Home][] //
+[Project Documents][Project-Documents] //
+[Developers][Developers] //
+[Technical Strategy][Technical-Strategy] //
+[Guides][Guides] //
+[Meeting Notes][Meeting-Notes] //
+[Feature Log][Feature-Log]
 * * *
 
 ##### Regular weekly meetings have been taking place since mid February.
@@ -90,7 +90,6 @@
 - Discussed the final stages of development, what was left to implement, and who would do it.
 - Decided on S3 storage structure.
 
-
 ## April 15 (8:00 - 9:00 PM)
 ### Dave and Tim
 
@@ -136,8 +135,7 @@ Worked on finalizing the code for the login and register functionality server si
 ### Dave & Steve
 
 - Met in the IMM ULab as part of coding implementation party
-- Dave (developed and added base rails application for users) - add Model, Controller, and several views
-  (due to SSH key, commit is authored to Tim)
+- Dave (developed and added base rails application for users) - add Model, Controller, and several views (due to SSH key, commit is authored to Tim)
 - Steve: continued development of creating and editing moments
 - Justin and Adam: worked from home on additional features
 
@@ -182,4 +180,4 @@ Worked with Marcelo to finalize verification code and AWS interaction with Dynam
 Continued work on moment creation. Developed a testing apparatus to determine types of moments to create. Became familiarized with the with data structure changes that have implemented. Reduced previously done work into a generic class. View still has minor bugs which will be squashed and sound and video implementation is still needed as well as overall sharing functionality.
 
 ### Tim Honeywell
-Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here](EC2-prep).) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.
+Started fresh EC2 micro instance, running Amazon Linux. Installed and configured basic toolset: git, gcc, make, openssl, rvm, ruby, and the AWS SDK. (Guide can be found [here][The-MyM-Backend].) Installed and investigated the possibilities of [Helios](http://helios.io/) as a backend framework.

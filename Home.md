@@ -1,10 +1,10 @@
-[Home](https://github.com/srz2/CSC470/wiki) //
-[Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) //
-[Developers](https://github.com/srz2/CSC470/wiki/Developers) //
-[Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) //
-[Guides](https://github.com/srz2/CSC470/wiki/Guides) //
-[Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
-[Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log) // [Final Report](https://github.com/srz2/CSC470/wiki/Final-Project-Report)
+[Home][] //
+[Project Documents][Project-Documents] //
+[Developers][Developers] //
+[Technical Strategy][Technical-Strategy] //
+[Guides][Guides] //
+[Meeting Notes][Meeting-Notes] //
+[Feature Log][Feature-Log]
 * * *
 
 MyM is a digital travelogue designed to revolutionize the way users submit content to social media. Designed for both heavy vacationers and the average user, MyM utilizes iOS functionality and Amazon Web Services to provide users with a unique experience.

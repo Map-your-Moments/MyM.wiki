@@ -1,49 +1,42 @@
-[Home](https://github.com/srz2/CSC470/wiki) //
-[Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) //
-[Developers](https://github.com/srz2/CSC470/wiki/Developers) //
-[Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) //
-[Guides](https://github.com/srz2/CSC470/wiki/Guides) //
-[Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
-[Feature Log](https://github.com/srz2/CSC470/wiki/Feature-Log) //
-[Final Report](https://github.com/srz2/CSC470/wiki/Final-Project-Report)
+[Home][] //
+[Project Documents][Project-Documents] //
+[Developers][Developers] //
+[Technical Strategy][Technical-Strategy] //
+[Guides][Guides] //
+[Meeting Notes][Meeting-Notes] //
+[Feature Log][Feature-Log]
 * * *
-
-
 
 # MyM
 _"Map your moments."_
 
-
-
-- [Developers](https://github.com/srz2/CSC470/wiki/Final-Project-Report#developers)
-- [Inception: Objectives and Overview](https://github.com/srz2/CSC470/wiki/Final-Project-Report#inception-objectives-and-overview)
-    - [Problem Statement](https://github.com/srz2/CSC470/wiki/Final-Project-Report#problem-statement)
-    - [Objective of System/Description of End Product](https://github.com/srz2/CSC470/wiki/Final-Project-Report#objective-of-system--description-of-end-product)
-    - [Importance and Need of Product](https://github.com/srz2/CSC470/wiki/Final-Project-Report#importance-and-need-of-product)
-    - [Similar Systems](https://github.com/srz2/CSC470/wiki/Final-Project-Report#similar-systems)
-    - [Innovation](https://github.com/srz2/CSC470/wiki/Final-Project-Report#innovation)
-    - [Computer Science Concepts and Technologies to Learn](https://github.com/srz2/CSC470/wiki/Final-Project-Report#computer-science-concepts-and-technologies-to-learn)
-    - [Diagrammatic Representation](https://github.com/srz2/CSC470/wiki/Final-Project-Report#diagrammatic-representation)
-    - [Other Possible Applications](https://github.com/srz2/CSC470/wiki/Final-Project-Report#other-possible-applications)
-- [Elaboration: Requirements Modeling and Analysis](https://github.com/srz2/CSC470/wiki/Final-Project-Report#elaboration-requirements-modeling-and-analysis)
-    - [Legal Issues](https://github.com/srz2/CSC470/wiki/Final-Project-Report#legal-issues)
-    - [Possible Applications of the System](https://github.com/srz2/CSC470/wiki/Final-Project-Report#possible-applications-of-the-system)
-    - [Use Case Diagram](https://github.com/srz2/CSC470/wiki/Final-Project-Report#use-case-diagram-for-system)
-    - [Use Case Descriptions](https://github.com/srz2/CSC470/wiki/Final-Project-Report#use-case-descriptions)
-    - [Mockup Images](https://github.com/srz2/CSC470/wiki/Final-Project-Report#mock-up-images)
-- [Elaboration: Design](https://github.com/srz2/CSC470/wiki/Final-Project-Report#elaboration-design)
-    - [Golden Rules](https://github.com/srz2/CSC470/wiki/Final-Project-Report#1---strive-for-consistency)
-    - [Class Diagrams](https://github.com/srz2/CSC470/wiki/Final-Project-Report#class-diagrams)
-    - [System Sequence Diagrams](https://github.com/srz2/CSC470/wiki/Final-Project-Report#system-sequence-diagrams)
-- [Construction: Implementation](https://github.com/srz2/CSC470/wiki/Final-Project-Report#construction-implementation)
-- [Construction: Testing](https://github.com/srz2/CSC470/wiki/Final-Project-Report#construction-testing)
-- [Transition: Maintenance](https://github.com/srz2/CSC470/wiki/Final-Project-Report#transition-maintenance)
-- [Transition: User Instructions](https://github.com/srz2/CSC470/wiki/Final-Project-Report#transition-user-instructions)
-    - [Developer Manual](https://github.com/srz2/CSC470/wiki/Final-Project-Report#mym-manual---developer)
-    - [User Manual](https://github.com/srz2/CSC470/wiki/Final-Project-Report#mym-manual---user)
-- [Experience and Conclusions](https://github.com/srz2/CSC470/wiki/Final-Project-Report#experience-and-conclusions)
-
-
+- [Developers](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#developers)
+- [Inception: Objectives and Overview](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#inception-objectives-and-overview)
+    - [Problem Statement](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#problem-statement)
+    - [Objective of System/Description of End Product](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#objective-of-system--description-of-end-product)
+    - [Importance and Need of Product](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#importance-and-need-of-product)
+    - [Similar Systems](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#similar-systems)
+    - [Innovation](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#innovation)
+    - [Computer Science Concepts and Technologies to Learn](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#computer-science-concepts-and-technologies-to-learn)
+    - [Diagrammatic Representation](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#diagrammatic-representation)
+    - [Other Possible Applications](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#other-possible-applications)
+- [Elaboration: Requirements Modeling and Analysis](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#elaboration-requirements-modeling-and-analysis)
+    - [Legal Issues](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#legal-issues)
+    - [Possible Applications of the System](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#possible-applications-of-the-system)
+    - [Use Case Diagram](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#use-case-diagram-for-system)
+    - [Use Case Descriptions](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#use-case-descriptions)
+    - [Mockup Images](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#mock-up-images)
+- [Elaboration: Design](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#elaboration-design)
+    - [Golden Rules](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#1---strive-for-consistency)
+    - [Class Diagrams](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#class-diagrams)
+    - [System Sequence Diagrams](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#system-sequence-diagrams)
+- [Construction: Implementation](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#construction-implementation)
+- [Construction: Testing](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#construction-testing)
+- [Transition: Maintenance](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#transition-maintenance)
+- [Transition: User Instructions](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#transition-user-instructions)
+    - [Developer Manual](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#mym-manual---developer)
+    - [User Manual](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#mym-manual---user)
+- [Experience and Conclusions](https://github.com/Map-your-Moments/MyM/wiki/Final-Project-Report#experience-and-conclusions)
 
 ### Developers
 - Adam Cumiskey (adam.cumiskey@gmail.com)
@@ -53,10 +46,8 @@ _"Map your moments."_
 - Justin Wagner (wagnerj5@tcnj.edu)
 - Steve Zilberberg (zilberb2@tcnj.edu)
 
-
-
 ## Inception: Objectives and Overview
-*A joint document is [here](https://github.com/srz2/CSC470/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageI-revised.pdf). The original is [here](https://github.com/srz2/CSC470/raw/master/Documentation/iOSTeamProjectProposalDraft.pdf). The updated version is in full below for convenience.*
+*A joint document is [here](https://github.com/Map-your-Moments/MyM/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageI-revised.pdf). The original is [here](https://github.com/Map-your-Moments/MyM/raw/master/Documentation/iOSTeamProjectProposalDraft.pdf). The updated version is in full below for convenience.*
 
 ### Problem Statement: 
 An iOS application needs to be created for the iPhone utilizing a minimum of five Amazon AWS cloud services. The application development should span the majority of the Spring semester and the final product should approach start-up quality.
@@ -85,10 +76,8 @@ To complete this project our group will have to learn and use various new tools 
 ### Other Possible Applications: 
 There are several additional applications for this project, including selling houses, travel guides/agents, and tracking band/celebrity tours. House agents could use the application to advertise houses for sale in the area. Travel guides or agents could use the application to promote various vacations and what different spots have to offer. Both house and travel agents could use the application to communicate with potential customers. Bands and celebrities could use the application to post content from tours or vacations so that users can track their day to day activities.
 
-
-
 ## Elaboration: Requirements Modeling and Analysis
-*A joint document is [here](https://github.com/srz2/CSC470/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageII-revised.pdf). The original is [here](https://github.com/srz2/CSC470/raw/master/Documentation/iOSStageII.pdf). The updated version is in full below for convenience.*
+*A joint document is [here](https://github.com/Map-your-Moments/MyM/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageII-revised.pdf). The original is [here](https://github.com/Map-your-Moments/MyM/raw/master/Documentation/iOSStageII.pdf). The updated version is in full below for convenience.*
 
 ### Legal Issues:
 
@@ -634,10 +623,8 @@ This is the screen that is shown when a user clicks the small blue arrow after c
 
 This is the screen is when you select a user from the search list that is still not your friend. You won't be able to see the map unless the other person accepts your friend's frequent. If the user don't accept friend'’ request, only followers, you are going to be able to follow the user instead of friending him.
 
-
-
 ## Elaboration: Design
-*Final report was edited for grammar and consistent clarity. No significant changes were made aside from updated interface images and diagrams. A joint document is [here](https://github.com/srz2/CSC470/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageIII-revised.pdf). The original is [here](https://github.com/srz2/CSC470/raw/master/Documentation/iOSStageIII.pdf). The updated version is in full below for convenience.*
+*Final report was edited for grammar and consistent clarity. No significant changes were made aside from updated interface images and diagrams. A joint document is [here](https://github.com/Map-your-Moments/MyM/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageIII-revised.pdf). The original is [here](https://github.com/Map-your-Moments/MyM/raw/master/Documentation/iOSStageIII.pdf). The updated version is in full below for convenience.*
 
 Shneiderman’s Eight Golden Rules of Interface Design are a set of standards that should be taken into account with all design projects in order to strive to make the best quality project. These standards are relevant in our project because as projects like ours become more streamlined, such as in a mobile device, the speed and quality of a solution become more and more important. Thinking about the eight rules helps us plan our project to deliver a high quality end result. The rules relate to: consistency, quick use through shortcuts, informative feedback, dialog closure, elegant error handling, reversal of actions, locus of control, and reduced short term memory load. As each of these rules are explained further below, it becomes more apparent how these qualities are not only necessary in a project like ours, but also how most of what they encompass should be expected.
 
@@ -748,12 +735,8 @@ Editing the settings / profile
 #### View Moment
 <img src="http://tfhoneywell.com/media/MyM-wiki/seq-momv.png" width="65%">
 
-
-
 ## Construction: Implementation
-The source code for the MyM project, along with its documentation, can be found in this [Github repository](https://github.com/srz2/CSC470).
-
-
+The source code for the MyM project, along with its documentation, can be found in this [Github repository](https://github.com/Map-your-Moments/MyM).
 
 ## Construction: Testing
 
@@ -834,12 +817,8 @@ We also tested if the Settings view was loading the proper information from the 
 
 <img src="http://tfhoneywell.com/media/MyM-wiki/Settings.png" width="30%">
 
-
-
 ## Transition: Maintenance
-The source code for the MyM project, along with its documentation, can be found in this [Github repository](https://github.com/srz2/CSC470).
-
-
+The source code for the MyM project, along with its documentation, can be found in this [Github repository](https://github.com/Map-your-Moments/MyM).
 
 ## Transition: User Instructions
 
@@ -1016,8 +995,6 @@ This view is only meant to view the moments, not to edit the information but in 
 In order to delete the moment, a user must first be the owner of the moment. Once entering the moment viewer, the user can scroll to the bottom of the view to the delete button. Once clicking the button, the user must confirm there deletion. Moment deletion is permanent.
 
 <img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentDelete.PNG" width="30%">
-
-
 
 ## Experience and Conclusions
 Each teammate submitted two essays individually to the Canvas Dropbox.

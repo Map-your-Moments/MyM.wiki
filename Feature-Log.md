@@ -1,10 +1,10 @@
-[Home](https://github.com/srz2/CSC470/wiki) //
-[Project Documents](https://github.com/srz2/CSC470/wiki/Project-Documents) //
-[Developers](https://github.com/srz2/CSC470/wiki/Developers) //
-[Technical Strategy](https://github.com/srz2/CSC470/wiki/Technical-Strategy) //
-[Guides](https://github.com/srz2/CSC470/wiki/Guides) //
-[Meeting Notes](https://github.com/srz2/CSC470/wiki/Meeting-Notes) //
-[Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log) // [Final Report](https://github.com/srz2/CSC470/wiki/Final-Project-Report)
+[Home][] //
+[Project Documents][Project-Documents] //
+[Developers][Developers] //
+[Technical Strategy][Technical-Strategy] //
+[Guides][Guides] //
+[Meeting Notes][Meeting-Notes] //
+[Feature Log][Feature-Log]
 * * *
 
 The project has been divided into multiple features to work on concurrently. Most features have had some form of pair programming. Each feature currently or previously branched is listed below, as well as contributors to each branch.
