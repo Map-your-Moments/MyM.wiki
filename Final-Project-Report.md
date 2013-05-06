@@ -260,7 +260,15 @@ The account settings view will display the user’s profile picture, username, p
 
 #### Create Moment
 
-ADD HERE STEVE
+This view is called by the main map view. Depending on which of the three buttons the user clicks on (Picture, Video, Text) determines the behavior of this view in order to create the respective moment type. Each type allows the user to enter a caption for the moment and a space delimitated string of tags. 
+
+If the user clicks the text moment button, the moment initializes with a text field view which will allows the user to type a text note to describe their moment.
+
+If the user clicks the picture moment button, the moment initializes the camera in order to take a picture. After taking a picture, the photo is selected and presented to the user on the moment creation view. After the photo is created, the user can either tap the photo to take a new one or click the submit button (after filling out at least a caption for the moment) to successfully create a new photo moment.
+
+If the user clicks the video moment button, the moment initializes the camera in order to take a video. The video has a time limit size of 5 seconds. After taking a video, the video is selected and then loaded and prepared to a movie player. This allows the movie to be played if desired. Also after taking the video, a thumnail is created and presented to the user as done in the photo moment. Like the photo moment, clicking on this thumbnail will allow the user to retake a video or click the submit button (after filling out at least a caption for the moment) to successfully create a new video moment.
+
+
 
 
 #### Display Moment
