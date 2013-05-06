@@ -17,8 +17,8 @@ Resources to be used:
 Resource usage will be shared amongst the group, to distribute costs.
 
 - Tim: EC2, SES, RDS
-- Marcelo: SES
-- Dave: DynamoDB
+- Marcelo: 
+- Dave: 
 - Justin: 
 - Adam: S3
 - Steve: 
