@@ -286,7 +286,19 @@ There is also protection against a user submitting a moment without content.
 
 #### Display Moment
 
-ADD HERE STEVE
+This view is called by the main map view. Once a user selects a moment pin, they can click on the accessory button which calls an instance of this view. Depending on which of the moment types the pin represents (Picture, Video, Text) determines the behavior of this view in order to view the respective moment type. Each moment type follows the same format, the content of the moment is viewed at the top followed by a list of its attributes; moment tags, date created, who the moment was created by, and its type followed by a delete button at the bottom of the view. A user may only delete a moment if they created it. They can not delete other user's moments.
+
+This view is only meant to view the moments, not to edit the information but in some cases, depending on the moment type, the user can interact with the moment viewer. If the moment text is longer than the view, the user may scroll the text view to see the remaining text. If a video view is present, the user may tap the play button at the top, which is where the moment content normally is in order to play the video. There is no user interaction, other than moment deletion, for viewing pictures.
+
+[View Moment Text](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentText.PNG)
+
+[View Moment Picture](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentPicture.PNG)
+
+[View Moment Video](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentVideo.PNG)
+
+In order to delete the moment, a user must first be the owner of the moment. Once entering the moment viewer, the user can scroll to the bottom of the view to the delete button. Once clicking the button, the user must confirm there deletion. Moment deletion is permanent.
+
+ [View Moment Delete Confirmation](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentDelete.PNG)
 
 ## Experience and Conclusions
 Each teammate submitted two essays individually to the Canvas Dropbox.
