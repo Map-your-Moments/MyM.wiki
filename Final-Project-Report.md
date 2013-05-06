@@ -799,9 +799,9 @@ During moment creation, there is a potential for two different types of errors t
 
 The second type of error that may occur in any of the three types of views is for a moment to to not have a caption.
 
+[No Caption](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentNoCaption_warning.PNG)
 
 Once a moment has all of its required content to be created, the moment is added and a pin, once the information is uploaded and the user is taken back to the map, will be dropped down on the map.
-
 
 ### Moment Detail
 From the map view, a moment pin may be selected. If the user clicks on the the accessory button on the pin view, it will load a moment detailed viewer. Depending on the content type, it will load one of three views. A text view which will load the text in order to view the moment, a picture which will represent the picture moment, or a video banner image which if clicked on will start the stored video of the moment.                                     
