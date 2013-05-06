@@ -74,6 +74,7 @@ The friends list view displays all of the user’s accepted friends. The user ca
 
 #### Add Friend
 This view displays a list of all users currently registered on MyM. A user can once again use the section index control at the right side of the screen or the search bar to find a specific user. If the current user clicks on another user’s name a friend request alert will be displayed on the screen. If the user clicks send, then a friend request email will be sent to the potential friend. A user can forgo searching for the user’s name and simply send a friend request email directly to a user’s email by clicking the add by email button at the top right of the screen, entering the email, and then pressing send. 
+
 [Add Friend](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/NewFriendRequest.png)
 
 #### Account Settings
