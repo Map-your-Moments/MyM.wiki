@@ -7,6 +7,8 @@
 [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
 * * *
 
+# EC2
+
 The MyM backend runs on EC2, specifically, an EC2 micro instance running the Amazon Linux AMI.
 
 To prep a fresh AMI for use, use the following guide. Substitute appropriate current version numbers as necessary.
@@ -36,4 +38,40 @@ rvm rubygems latest
 gem install aws-sdk
 gem install rails
 gem install therubyracer
+```
+
+# S3
+
+set Identifier:
+```text
+latitude_longitude_title_username_timestamp
+(eg. 3.546318_-69.960938_Bike Ride_adamc_1366135254)
+```
+
+set Content-Type:
+```text
+image/png
+audio/mpeg
+video/mp4
+text/plain
+```
+
+set Caption:
+```text
+lalala
+```
+
+This schema is used so that the mapview only has to query S3. When a user wants to view a moment in more detail, the additional data (namely, comments) will be accessed from RDS via the Rails server.
+
+# Rails
+
+Detach the server:
+```bash
+rails s -d 
+```
+Kill a detached server:
+```
+cat tmp/pids/server.pid
+kill -9 [pid]
+rm tmp/pids/server.pid
 ```
