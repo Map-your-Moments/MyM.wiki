@@ -801,6 +801,21 @@ Once a moment has all of its required content to be created, the moment is added
 
 
 ### Moment Detail
+From the map view, a moment pin may be selected. If the user clicks on the the accessory button on the pin view, it will load a moment detailed viewer. Depending on the content type, it will load one of three views. A text view which will load the text in order to view the moment, a picture which will represent the picture moment, or a video banner image which if clicked on will start the stored video of the moment.                                     
+Once clicking on the play button, a movie player is loaded with the moment video which on screen controls to view the video.
+
+
+
+
+
+
+
+
+
+
+
+Last, the user may view a list of information including, moment tags, date created, who the moment was created by, the type of moment, and a method to delete the moment (so long as the user owns it). Once clicking the delete button, the user must confirm to actually delete the moment.
+
 
 ### Moments on the Map
 After creating some moments, we had to make sure we could see all the moments on the map. Creating a new moment, generates a new pin on the map.
