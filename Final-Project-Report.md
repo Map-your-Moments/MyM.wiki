@@ -284,9 +284,6 @@ There is also protection against a user submitting a moment without content.
 
 
 
- 
-
-
 #### Display Moment
 
 ADD HERE STEVE
