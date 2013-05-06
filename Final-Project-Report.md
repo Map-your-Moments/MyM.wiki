@@ -804,18 +804,24 @@ The second type of error that may occur in any of the three types of views is fo
 Once a moment has all of its required content to be created, the moment is added and a pin, once the information is uploaded and the user is taken back to the map, will be dropped down on the map.
 
 ### Moment Detail
-From the map view, a moment pin may be selected. If the user clicks on the the accessory button on the pin view, it will load a moment detailed viewer. Depending on the content type, it will load one of three views. A text view which will load the text in order to view the moment, a picture which will represent the picture moment, or a video banner image which if clicked on will start the stored video of the moment.                                     
-Once clicking on the play button, a movie player is loaded with the moment video which on screen controls to view the video.
-
+From the map view, a moment pin may be selected. If the user clicks on the the accessory button on the pin view, it will load a moment detailed viewer. Depending on the content type, it will load one of three views. A text view which will load the text in order to view the moment, a picture which will represent the picture moment, or a video banner image which if clicked on will start the stored video of the moment.    
 
 [View Moment Text](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentText.PNG)
 
 [View Moment Picture](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentPicture.PNG)
 
 [View Moment Video](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentVideo.PNG)
+                                 
+Once clicking on the play button, a movie player is loaded with the moment video which on screen controls to view the video.
+
+[View Moment Video Playing](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentVideo_videoplaying.PNG)
+
 
 Last, the user may view a list of information including, moment tags, date created, who the moment was created by, the type of moment, and a method to delete the moment (so long as the user owns it). Once clicking the delete button, the user must confirm to actually delete the moment.
 
+[List Moment Data](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentListData.PNG)
+
+[Delete Moment](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentDelete.PNG)
 
 ### Moments on the Map
 After creating some moments, we had to make sure we could see all the moments on the map. Creating a new moment, generates a new pin on the map.
