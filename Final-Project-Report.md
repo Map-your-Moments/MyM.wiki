@@ -56,7 +56,7 @@ _"Map your moments."_
 
 
 ## Inception: Objectives and Overview
-*Original version of document is located [here](). The original document has been marked with asterisks for sections that were updated in order to better illustrate the adjustments made for the final report.*
+*A joint document is [here](https://github.com/srz2/CSC470/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageI-revised.pdf). The original is [here](https://github.com/srz2/CSC470/raw/master/Documentation/iOSTeamProjectProposalDraft.pdf). The updated version is in full below for convenience.*
 
 ### Problem Statement: 
 An iOS application needs to be created for the iPhone utilizing a minimum of five Amazon AWS cloud services. The application development should span the majority of the Spring semester and the final product should approach start-up quality.
@@ -88,9 +88,7 @@ There are several additional applications for this project, including selling ho
 
 
 ## Elaboration: Requirements Modeling and Analysis
-*Final report was edited for grammar and consistent clarity. No significant changes were made aside from updated interface images and diagrams.*
-
-[Original report](https://github.com/srz2/CSC470/raw/master/Documentation/iOSStageII.pdf)
+*A joint document is [here](https://github.com/srz2/CSC470/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageII-revised.pdf). The original is [here](https://github.com/srz2/CSC470/raw/master/Documentation/iOSStageII.pdf). The updated version is in full below for convenience.*
 
 ### Legal Issues:
 
@@ -639,9 +637,7 @@ This is the screen is when you select a user from the search list that is still 
 
 
 ## Elaboration: Design
-*Final report was edited for grammar and consistent clarity. No significant changes were made aside from updated interface images and diagrams.*
-
-[Original report](https://github.com/srz2/CSC470/raw/master/Documentation/iOSStageIII.pdf)
+*Final report was edited for grammar and consistent clarity. No significant changes were made aside from updated interface images and diagrams. A joint document is [here](https://github.com/srz2/CSC470/raw/master/Documentation/Final%20Documentation/pdf-rev/iOS-StageIII-revised.pdf). The original is [here](https://github.com/srz2/CSC470/raw/master/Documentation/iOSStageIII.pdf). The updated version is in full below for convenience.*
 
 Shneiderman’s Eight Golden Rules of Interface Design are a set of standards that should be taken into account with all design projects in order to strive to make the best quality project. These standards are relevant in our project because as projects like ours become more streamlined, such as in a mobile device, the speed and quality of a solution become more and more important. Thinking about the eight rules helps us plan our project to deliver a high quality end result. The rules relate to: consistency, quick use through shortcuts, informative feedback, dialog closure, elegant error handling, reversal of actions, locus of control, and reduced short term memory load. As each of these rules are explained further below, it becomes more apparent how these qualities are not only necessary in a project like ours, but also how most of what they encompass should be expected.
 
