@@ -268,7 +268,7 @@ If the user clicks the picture moment button, the moment initializes the camera 
 
 If the user clicks the video moment button, the moment initializes the camera in order to take a video. The video has a time limit size of 5 seconds. After taking a video, the video is selected and then loaded and prepared to a movie player. This allows the movie to be played if desired. Also after taking the video, a thumnail is created and presented to the user as done in the photo moment. Like the photo moment, clicking on this thumbnail will allow the user to retake a video or click the submit button (after filling out at least a caption for the moment) to successfully create a new video moment.
 
-
+![Create Moment Text](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentText.PNG)
 
 
 #### Display Moment
