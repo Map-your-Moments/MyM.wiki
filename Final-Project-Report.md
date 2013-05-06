@@ -791,6 +791,14 @@ To speed up the navigation within the application we provide the user two, one t
 ![Alt text](http://tfhoneywell.com/media/MyM-wiki/AwesomeMenuNavMenu.png)
 
 ### Moment Creation
+During moment creation, there is a potential for two different types of errors that need to be checked. One is where the user exits the camera and provides no picture/video content. This type of error can also occur in a text moment creation where the user doesn’t input any text. The lack of content, if the user presses submit, will cause an error message to show.
+
+
+The second type of error that may occur in any of the three types of views is for a moment to to not have a caption.
+
+
+Once a moment has all of its required content to be created, the moment is added and a pin, once the information is uploaded and the user is taken back to the map, will be dropped down on the map.
+
 
 ### Moment Detail
 
