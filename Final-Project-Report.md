@@ -793,6 +793,9 @@ To speed up the navigation within the application we provide the user two, one t
 ### Moment Creation
 During moment creation, there is a potential for two different types of errors that need to be checked. One is where the user exits the camera and provides no picture/video content. This type of error can also occur in a text moment creation where the user doesn’t input any text. The lack of content, if the user presses submit, will cause an error message to show.
 
+![No Content](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentNoContent_warning.PNG)
+
+![No Content](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/createMomentNoTextContent_Warning.PNG)
 
 The second type of error that may occur in any of the three types of views is for a moment to to not have a caption.
 
