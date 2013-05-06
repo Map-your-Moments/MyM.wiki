@@ -1,10 +1,10 @@
-[Home][] //
-[Project Documents][Project-Documents] //
-[Developers][Developers] //
-[Technical Strategy][Technical-Strategy] //
-[Guides][Guides] //
-[Meeting Notes][Meeting-Notes] //
-[Feature Log][Feature-Log]
+[Home]() //
+[Project Documents](Project-Documents) //
+[Developers](Developers) //
+[Technical Strategy](Technical-Strategy) //
+[Guides](Guides) //
+[Meeting Notes](Meeting-Notes) //
+[Feature Log](Feature-Log)
 * * *
 
 The project has been divided into multiple features to work on concurrently. Most features have had some form of pair programming. Each feature currently or previously branched is listed below, as well as contributors to each branch.

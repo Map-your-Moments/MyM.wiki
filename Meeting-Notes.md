@@ -1,10 +1,10 @@
-[Home][] //
-[Project Documents][Project-Documents] //
-[Developers][Developers] //
-[Technical Strategy][Technical-Strategy] //
-[Guides][Guides] //
-[Meeting Notes][Meeting-Notes] //
-[Feature Log][Feature-Log]
+[Home]() //
+[Project Documents](Project-Documents) //
+[Developers](Developers) //
+[Technical Strategy](Technical-Strategy) //
+[Guides](Guides) //
+[Meeting Notes](Meeting-Notes) //
+[Feature Log](Feature-Log)
 * * *
 
 ##### Regular weekly meetings have been taking place since mid February.
