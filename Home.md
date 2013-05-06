@@ -7,10 +7,6 @@
 [Feature Log] (https://github.com/srz2/CSC470/wiki/Feature-Log)
 * * *
 
-### Team: iOS
-### Project: MyM - "Map your Moments"
-
-* * *
 MyM is a digital travelogue designed to revolutionize the way users submit content to social media. Designed for both heavy vacationers and the average user, MyM utilizes iOS functionality and Amazon Web Services to provide users with a unique experience.
 
 Users will be able to submit moments to the MyM servers using an iPhone from around the world in either text, image, or video formats. All moments will be added to a user's map so they can track places visited as well as what they did at each place. Users will be able to friend each other in order to track each other's whereabouts and what their friends are up to.
