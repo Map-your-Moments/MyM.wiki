@@ -808,14 +808,11 @@ From the map view, a moment pin may be selected. If the user clicks on the the a
 Once clicking on the play button, a movie player is loaded with the moment video which on screen controls to view the video.
 
 
+[View Moment Text](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentText.PNG)
 
+[View Moment Picture](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentPicture.PNG)
 
-
-
-
-
-
-
+[View Moment Video](https://github.com/srz2/CSC470/blob/janitor/Documentation/Final%20Documentation/viewMomentVideo.PNG)
 
 Last, the user may view a list of information including, moment tags, date created, who the moment was created by, the type of moment, and a method to delete the moment (so long as the user owns it). Once clicking the delete button, the user must confirm to actually delete the moment.
 
