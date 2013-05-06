@@ -588,51 +588,51 @@ Scenario:
 
 ### Mock Up Images:
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-login.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-login.png" width="30%">
 
 In the login screen, the user will be able to login to an existing account, or register for a new account on the top left. At the bottom left, the user can access the About information.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-settings.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-settings.png" width="30%">
 
 This is the settings screen. Users can access and change information about their account such as their password in the Account tab. You can delete your account inside the General tab. The Sharing tab allows the user to set their options for sharing their maps and their moments. The Privacy tab allows a user to set who can view and follow their Maps and information about their account. The Notifications tab allows a user to set what notifications will be shown to them in their recent activity. Notifications could also be sent to a phone or an email. The Security tab allows a user to set up more authentication steps for logging into their account. The About tab displays information about the app, such as copyright information and the names of the app’s creators. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-map.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-map.png" width="30%">
 
 This is the main Map page that a user will see upon successful login. The - symbol will be a + on start up, but can be expanded to display the various methods of adding moments to your Map.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-moment.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-moment.png" width="30%">
 
 A user can click on a moment on their Map or their friends’ Maps to display the moment as seen above. The user can click the small blue arrow to bring up more detailed information about the moment such as comments and tags. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-menu.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-menu.png" width="30%">
 
 Swiping left to right brings up a menu of various options for the user to access. The user can view their profile information, view a listing of their trips, view their recent activities (notifications), view their friends list (includes who they are following), view their settings, and sign out from the session. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-filter.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-filter.png" width="30%">
 
 Swiping right to left brings up a list of all of the user’s friends and people they follow. Using the search bar they can search for a specific friend. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-friends.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-friends.png" width="30%">
 
 This is the menu that appears when a user chooses Friends List from the menu shown by swiping right to left on the main Map screen. A user can click the top left icon to return to the map and can use the dropdown menu in the top right to filter between friends, followers, and people you are following. The search bar can be used to find a specific person. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-camera.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-camera.png" width="30%">
 
 This is the built in camera interface that launches when a user chooses to create a new picture/video moment from the expanded icon menu on the main Map. The options button allows a user to set flash to be on/off/auto, to switch between the front and back camera, and to turn gridding on/off. The bottom left arrow icon returns the user to the main Map. clicking the camera icon takes a picture whereas clicking the red dot starts a video recording. The picture icon in the bottom left allows a user to choose an image/video from their pre-existing camera roll. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-post.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-post.png" width="30%">
 
 After a photo has been taken for a created moment, the user chooses to add a caption, tag any friends, and selects a trip to add the moment to. Sharing the moment finishes its creation and pressing back exits the creation of the moment.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-note.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-note.png" width="30%">
 
 This is the screen that a user is taken to when choosing to create a “note” moment. The user can type the note, add a caption, tags friends, and select a trip to add it to. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-comments.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-comments.png" width="30%">
 
 This is the screen that is shown when a user clicks the small blue arrow after clicking a moment on a map. The moment is displayed and the caption, friend tags, and comments are shown. A user or friend can create a new comment about the moment and the owner of the moment can edit its information. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-confirm.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/mockup-confirm.png" width="30%">
 
 This is the screen is when you select a user from the search list that is still not your friend. You won't be able to see the map unless the other person accepts your friend's frequent. If the user don't accept friend'’ request, only followers, you are going to be able to follow the user instead of friending him.
 
@@ -664,7 +664,7 @@ As an example we have the little menu at the very bottom, that once it is clicke
 
 The application will utilize a swiping menu on the left that gives the user access to all main functionalities.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/AwesomeMenuNavMenu.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/AwesomeMenuNavMenu.png" width="30%">
 
 ### 3 - Offer informative feedback
 For every operator action, there should be some system feedback. For frequent and minor actions, the response can be modest, while for infrequent and major actions, the response should be more substantial.
@@ -679,8 +679,8 @@ Sequences of actions should be organized into groups with a beginning, middle, a
 
 Our application has three major action sequences available to the user: sharing a moment, adding a friend, and viewing a moment. All main action sequences end with the user viewing the main map screen or an appropriate AJNotification. Users will be directed through the action sequences if they so choose, but will know they have completed their chosen action when the map reappears with new content or they receive a notification.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%" padding-left="10px" padding-right="10px"> 
-<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordsNotEqual.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%"> 
+<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordsNotEqual.png" width="30%">
 
 ### 5 - Offer simple error handling
 As much as possible, design the system so the user cannot make a serious error. If an error is made, the system should be able to detect the error and offer simple, comprehensible mechanisms for handling the error.
@@ -689,15 +689,15 @@ There will be a large amount of redundancy built into the application to assure 
 
 Another issue is network connectivity. Although not necessarily under the user’s control, the app should not allow the user to enter or access content without a stable network connection. If it did, the user could encounter the frustrating case of a hanging or unresponsive app. If the user loses a network connection, the application will gracefully save its state, including any existing user input, and display a modal notifying the user of the dropped connection.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordTooShort.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordTooShort.png" width="30%">
 
 ### 6 - Permit easy reversal of actions
 This feature relieves anxiety, since the user knows that errors can be undone; it thus encourages exploration of unfamiliar options. The units of reversibility may be a single action, a data entry, or a complete group of actions.
 
 Users will always be able to undo their actions. The application will allow the user to: edit account, remove moment, and remove account. This will let users fix/undo any undesired actions.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/ChangePassword.png" width="30%" padding-left="10px" padding-right="10px"> 
-<img src="http://tfhoneywell.com/media/MyM-wiki/ChangePasswordNew.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/ChangePassword.png" width="30%"> 
+<img src="http://tfhoneywell.com/media/MyM-wiki/ChangePasswordNew.png" width="30%">
 
 ### 7 - Support internal locus of control
 Experienced operators strongly desire the sense that they are in charge of the system and that the system responds to their actions. Design the system to make users the initiators of actions rather than the responders.
@@ -722,35 +722,35 @@ Editing the settings / profile
 ![Alt text](http://tfhoneywell.com/media/MyM-wiki/ViewControllerClassDiagrams.png)
 
 #### Model Class Design Diagrams
-<img src="http://tfhoneywell.com/media/MyM-wiki/ContentClassDiagram.png" width="30%" padding-left="10px" padding-right="10px"> 
-<img src="http://tfhoneywell.com/media/MyM-wiki/UserClassDiagram.png" width="30%" padding-left="10px" padding-right="10px"> 
-<img src="http://tfhoneywell.com/media/MyM-wiki/MomentClassDiagram.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/ContentClassDiagram.png" width="30%"> 
+<img src="http://tfhoneywell.com/media/MyM-wiki/UserClassDiagram.png" width="30%"> 
+<img src="http://tfhoneywell.com/media/MyM-wiki/MomentClassDesign.png" width="30%">
 
 #### System Sequence Diagrams
 
 #### Sign In
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-signin.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-signin.png" width="65%">
 
 #### Register New User
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-register.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-register.png" width="65%">
 
 #### Map
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-map.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-map.png" width="65%">
 
 #### Friends List
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-friends.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-friends.png" width="65%">
 
 #### Add Friend 
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-addfriend.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-addfriend.png" width="65%">
 
 #### Profile & Settings
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-profsetts.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-profsetts.png" width="65%">
 
 #### Create Moment
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-momcr.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-momcr.png" width="65%">
 
 #### View Moment
-<img src="http://tfhoneywell.com/media/MyM-wiki/seq-momv.png" width="50%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/seq-momv.png" width="65%">
 
 
 
@@ -766,81 +766,77 @@ To ensure that the application was working properly, we conducted a series of te
 ### Registering:
 Ensure that the user has entered valid information. The first picture has an empty username. The second one we provided two passwords that are not equal. For both cases we got a warning telling us that the information was not right.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/EmptyUsernameRegister.png" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordsNotEqual.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/EmptyUsernameRegister.png" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordsNotEqual.png" width="30%">
 
 On the first picture we provided a password that is too short and on the second one we provided a username that is already exists. For both cases we got a warning telling us that the information was not right.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordTooShort.png" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/UsernameAlreadyExists.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/PasswordTooShort.png" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/UsernameAlreadyExists.png" width="30%">
 
 To ensure the registering process was also creating an account. We provided enough information to be able to create an account. As expected we were pushed back to the login view. A banner stating that the account was created successfully also showed.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/AccountCreated.png" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/welcomeEmail.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/AccountCreated.png" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/welcomeEmail.png" width="60%">
 
 ### Login
 Once we got the registering to work, we were able to test the login. We first provided wrong information to ensure that wrong credentials would not let a user sign in. Providing the correct credentials, redirects the user to the main view, the map view.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/Wrong%20Username-Password.png" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/MapView.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/Wrong%20Username-Password.png" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/MapView.png" width="30%">
 
 ### Awesome Menu and Navigation Menu
 To speed up the navigation within the application we provide the user two, one touch away, menus. The awesome menu and a navigation menu.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/AwesomeMenuNavMenu.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/AwesomeMenuNavMenu.png" width="30%">
 
 ### Moment Creation
 During moment creation, there is a potential for two different types of errors that need to be checked. One is where the user exits the camera and provides no picture/video content. This type of error can also occur in a text moment creation where the user doesn’t input any text. The lack of content, if the user presses submit, will cause an error message to show.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent_warning.PNG" width="30%" padding-left="10px" padding-right="10px">
-
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoTextContent_Warning.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent_warning.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoTextContent_Warning.PNG" width="30%">
 
 The second type of error that may occur in any of the three types of views is for a moment to to not have a caption.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoCaption_warning.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoCaption_warning.PNG" width="30%">
 
 Once a moment has all of its required content to be created, the moment is added and a pin, once the information is uploaded and the user is taken back to the map, will be dropped down on the map.
 
 ### Moment Detail
 From the map view, a moment pin may be selected. If the user clicks on the the accessory button on the pin view, it will load a moment detailed viewer. Depending on the content type, it will load one of three views. A text view which will load the text in order to view the moment, a picture which will represent the picture moment, or a video banner image which if clicked on will start the stored video of the moment.    
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentText.PNG" width="30%" padding-left="10px" padding-right="10px">
-
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentPicture.PNG" width="30%" padding-left="10px" padding-right="10px">
-
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentVideo.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentText.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentPicture.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentVideo.PNG" width="30%">
                                  
 Once clicking on the play button, a movie player is loaded with the moment video which on screen controls to view the video.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentVideo_videoplaying.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentVideo_videoplaying.PNG" width="30%">
 
 Last, the user may view a list of information including, moment tags, date created, who the moment was created by, the type of moment, and a method to delete the moment (so long as the user owns it). Once clicking the delete button, the user must confirm to actually delete the moment.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentListData.PNG" width="30%" padding-left="10px" padding-right="10px">
-
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentDelete.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentListData.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentDelete.PNG" width="30%">
 
 ### Moments on the Map
 After creating some moments, we had to make sure we could see all the moments on the map. Creating a new moment, generates a new pin on the map.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/PinDetail.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/PinDetail.png" width="30%">
 
 ### Friends and Gravatar
 The first thing we tested was if we could see all the people we could request friendship, among with that, we tested it the Gravatar avatars were working properly. As you can see,user that have their email as their gravatar email get a profile picture. Otherwise you get a default picture. Clicking on one of the users send a friend request.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/FriendsList.png" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/FriendsList.png" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%">
 
 An email confirmation is going to be send to the user you want to be friends with. The user must accept your friendship.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/FriendRequest.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/FriendRequest.png" width="60%">
 
 ### Account Settings
 We also tested if the Settings view was loading the proper information from the server
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/Settings.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/Settings.png" width="30%">
 
 
 
@@ -880,7 +876,7 @@ sudo yum install sqlite-devel
 
 // install rvm
 bash -s stable < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer)
-echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function'  padding-left="10px" padding-right="10px"> padding-left="10px" padding-right="10px"> ~/.bash_profile
+echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bash_profile
 source ~/.bash_profile
 rvm install 1.9.3 && rvm use 1.9.3 (workaround if fails because of patch - run "rvm get head" and then "rvm install 1.9.3 --autolibs=3")
 rvm rubygems latest
@@ -961,33 +957,33 @@ When you first open the application you will be brought to the Sign In View.
 #### Sign In
 At the bottom of the view is a button to create a new MyM account called Register. Clicking this button will send the user to the Register View (see below for intstructions).  Next to the Register button is an up arrow surrounded in a white square. Swiping up from this arrow will display a scrollable About View, which explains MyM, provides the names of the developers, and gives a list of third-party libraries used. Once you have registered an account, you can input your username and password into the appropriate text boxes and click Log In to log in to your account. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/LogIn.png" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/About.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/LogIn.png" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/About.png" width="30%">
 
 #### Register
 The register view has six fields that are all required to set up a MyM account.  The first field is the username you will use to sign into your account and that will be displayed on the map callouts for your moments.  The second field is the name that will be displayed on your friends’ friends lists. The third and fourth fields are the password that will be associated with your account. Your password must be at least eight characters in length to be valid. Finally, the last two fields are for a valid email address to send emails to for successful registration and friend request confirmation links. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/Register.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/Register.png" width="30%">
 
 #### Map
 The map is the bread and butter of MyM. When the map loads for the first time it will zoom in on the user’s current location. Users can replicate this zoom again by pressing the zoom button at the top right of the screen. On the map, all of your moments and your friends’ moments are displayed as pins. Clicking on a pin displays a callout with the username and title of the moment as well as a detail disclosure button, which when clicked will send the user to a detailed view of that moment. At the bottom right of the screen is the create moment button. Clicking on the button brings up three additional buttons, each pertaining to a specific moment type: Picture, Video, and Text. Clicking on one of these buttons will launch the respective moment creation view. Clicking on the create moment button again will dismiss the three additional buttons. Users can make their navigation menu appear by clicking on the menu button at the top left of the screen or by swiping from the left side of the screen. This menu has three buttons: Friends, Account Settings, and Sign Out. Clicking on the Friends button will launch a new view that displays all the user’s friends. Clicking on the Account Settings button will display the user’s profile and allow the user to change their password and email as well as permanently delete their account.  Clicking on the sign out button will end the current user session and return the user to the sign in view.  Tapping anywhere on the map or clicking the menu button again will dismiss the menu. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/MapView.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/MapView.png" width="30%">
 
 #### Friends List
 The friends list view displays all of the user’s accepted friends. The user can either use the section index control along the right side of the screen to find a friend alphabetically, or search for a friend’s name in the search bar. If a friend is clicked, the application will launch a new view displaying the friend’s account information and a button to delete that friend from the user’s friends list. A user can also replicate this deletion functionality by swiping over a friend’s name on the friends list and clicking the delete button. Pressing the + button at the top right of the view launches a new view to add friends to a user’s friends list. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/FriendsList.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/FriendsList.png" width="30%">
 
 #### Add Friend
 This view displays a list of all users currently registered on MyM. A user can once again use the section index control at the right side of the screen or the search bar to find a specific user. If the current user clicks on another user’s name a friend request alert will be displayed on the screen. If the user clicks send, then a friend request email will be sent to the potential friend. A user can forgo searching for the user’s name and simply send a friend request email directly to a user’s email by clicking the add by email button at the top right of the screen, entering the email, and then pressing send. 
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/NewFriendRequest.png" width="30%">
 
 #### Account Settings
 The account settings view will display the user’s profile picture, username, password length, email, and friend count. By clicking on either the password or email field the user can change their email by confirming their current password and then inputting the new password or email. A user can click the field displaying their friend count to display their friends list. Finally, the user can delete their account permanently by clicking the delete account button at the bottom of the view and confirming the deletion. If a user deletes their account they will be forcibly moved to the sign in screen.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/Settings.png" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/Settings.png" width="30%">
 
 #### Create Moment
 
@@ -999,17 +995,17 @@ If the user clicks the picture moment button, the moment initializes the camera 
 
 If the user clicks the video moment button, the moment initializes the camera in order to take a video. The video has a time limit size of 5 seconds. After taking a video, the video is selected and then loaded and prepared to a movie player. This allows the movie to be played if desired. Also after taking the video, a thumnail is created and presented to the user as done in the photo moment. Like the photo moment, clicking on this thumbnail will allow the user to retake a video or click the submit button (after filling out at least a caption for the moment) to successfully create a new video moment.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentText.PNG" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentPicture.PNG" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentVideo.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentText.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentPicture.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentVideo.PNG" width="30%">
 
 There is error checking to protect from incorrect moment entries. If the user tries to create a picture/video moment and then cancels the camera view, a no content view is created to give the user an opportunity to restart the camera without having to exit the view.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent.PNG" width="30%">
 
 There is also protection against a user submitting a moment without content.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent_warning.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/createMomentNoContent_warning.PNG" width="30%">
 
 #### Display Moment
 
@@ -1017,13 +1013,13 @@ This view is called by the main map view. Once a user selects a moment pin, they
 
 This view is only meant to view the moments, not to edit the information but in some cases, depending on the moment type, the user can interact with the moment viewer. If the moment text is longer than the view, the user may scroll the text view to see the remaining text. If a video view is present, the user may tap the play button at the top, which is where the moment content normally is in order to play the video. There is no user interaction, other than moment deletion, for viewing pictures.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentText.PNG" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentPicture.PNG" width="30%" padding-left="10px" padding-right="10px">
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentVideo.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentText.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentPicture.PNG" width="30%">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentVideo.PNG" width="30%">
 
 In order to delete the moment, a user must first be the owner of the moment. Once entering the moment viewer, the user can scroll to the bottom of the view to the delete button. Once clicking the button, the user must confirm there deletion. Moment deletion is permanent.
 
-<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentDelete.PNG" width="30%" padding-left="10px" padding-right="10px">
+<img src="http://tfhoneywell.com/media/MyM-wiki/viewMomentDelete.PNG" width="30%">
 
 
 
